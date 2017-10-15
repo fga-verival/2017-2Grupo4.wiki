@@ -5,6 +5,7 @@
 15/10/2017 | 0.1      | Início da estrutura e Introdução | Harrison Pedro e Gustavo Lopes
 15/10/2017 | 0.2      | Diagrama de Fishbone | Harrison Pedro
 15/10/2017 | 0.3      | Objetivos | Guilherme Sant'Ana e Gustavo Lopes
+15/10/2017 | 0.4 | Artefatos | Gustavo Lopes, Guilherme Sant'Ana, Harrison Pedro, Naiara Andrade
 
 # Sumário
 
@@ -20,7 +21,8 @@
 4. [Questões de Pesquisa]()
 5. [Referencial Teórico]()
 6. [Propostas de Solução]()
-7. [Artefatos]()
+7. [Artefatos](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-1#7-artefatos)
+8. [Referências Bibliográficas]()
 
 # 1. Introdução
 
@@ -54,3 +56,41 @@
 * <p align = "justify">Elaborar um checklist para comparação dos cenários criados pelos desenvolvedores e pelos cenários executados pelos usuários.  
 * <p align = "justify">Identificar quais cenários não foram identificados pelos desenvolvedores e, dessa forma, quais funcionalidades do software não foram corretamente testadas.   
 * <p align = "justify">Avaliar se a técnica de teste de aceitação automatizados condiz com os cenários executados pelos usuários.  
+
+
+# 7. Artefatos
+
+<p align = "justify"> Os artefatos serão abordados em três partes, artefatos de ferramenta, artefatos para testes beta e elaboração dos checklists para comparação de ambos os testes. O primeiro envolve o uso de uma ferramenta que seja capaz de simular um usuário navegando pelo sistema de forma a analisar se os resultados apresentados na tela são compatíveis com os resultados esperados do cenário. O segundo envolve a interação de usuários finais reais com o software, a fim de realizar uma atividade proposta que seja baseado em cenários montados para a ferramenta de teste automatizado. O terceiro envolve a análise e relatório dos resultados coletados nas duas etapas anteriores de forma comparativa, apontando possíveis falhas nos cenários montados. </p>
+
+## 7.1. Artefatos de ferramenta
+
+<p align = "justify"> As ferramentas de testes automatizados de interface tem o objetivo de verificar se as etapas propostas de atividades no cenário levam aos resultados esperados para aquelas ações requisitadas. Esses cenários consistem de: </p>
+
+* Descrição do cenário
+* Atividades que compõem o cenário
+* Resultados esperados para cada atividade
+
+<p align = "justify"> Vários cenários podem ser criados, de forma a atender diversos comportamentos do usuário. Neste trabalho serão verificados cenários comuns em aplicações do ramo de e-commerce, de forma analisar quais cenários foram cumpridos ou não, e no caso negativo quais atividades falharam. </p>
+
+## 7.2. Artefatos para testes de usabilidade
+		
+<p align = "justify"> Os testes de usabilidade servem para avaliar se o público-alvo da aplicação interage de forma esperada com o produto construído através de tarefas propostas pelo avaliador. No caso, essas tarefas propostas seriam a execução dos cenários levantados nos testes automatizados, de forma que seja possível notar divergências no comportamento esperado e no executado pelo usuário. </p>
+<p align = "justify"> Nesses testes o avaliador é responsável por gerar relatórios do comportamento do usuário para cumprir as atividades, aonde tais relatórios podem envolver: </p>
+
+* O usuário conseguiu realizar a tarefa?
+*  Número de passos para executar atividade
+*  Desvio de atividades
+*  Dificuldades de interação observadas
+		
+<p align = "justify"> Esse relatório será utilizado como base para elaboração do artefato seguinte. </p>
+
+## 7.3. Artefatos da análise dos cenários envolvidos nos dois testes
+		
+<p align = "justify"> A análise dos artefatos levantados anteriormente de forma comparativa será efetuada e gerará um relatório no qual serão especificados: </p>
+
+* Relatório dos cenários nos testes de aceitação
+* Relatórios dos cenários nos testes de usabilidade aplicados
+* Análise desses relatórios e apontamento de divergências nos cenários
+* <p align = "justify"> Apontamento dos pontos problemáticos da aplicação a partir das divergências de comportamento do usuário em relação ao cenário esperado </p>
+
+# 8. Referências Bibliográficas
