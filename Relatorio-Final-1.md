@@ -4,6 +4,7 @@
 ---------|------------|---------------|---------------
 15/10/2017 | 0.1      | Início da estrutura e Introdução | Harrison Pedro e Gustavo Lopes
 15/10/2017 | 0.2      | Diagrama de Fishbone | Harrison Pedro
+15/10/2017 | 0.3      | Objetivos | Guilherme Sant'Ana e Gustavo Lopes
 
 # Sumário
 
@@ -13,7 +14,9 @@
 1.3. [Problema](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-1#13-problema)<br>
 1.3.1. [Fishbone](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-1#131-fishbone)
 2. [Problema](https://github.com/fga-verival/2017-2Grupo4/wiki/Problema)
-3. [Objetivos]()
+3. [Objetivos](#3-objetivos)  
+3.1 [Objetivos Gerais](#31-objetivos-gerais)  
+3.2 [Objetivos Específicos](#32-objetivos-específicos)  
 4. [Questões de Pesquisa]()
 5. [Referencial Teórico]()
 6. [Propostas de Solução]()
@@ -38,3 +41,16 @@
 
 <img src="https://i.imgur.com/V5YuikE.png" width=1000>
 <p align = "center"><b>Diagrama de Fishbone</b><br>
+
+# 3. Objetivos
+## 3.1 Objetivos Gerais
+* <p align = "justify">Os objetivos gerais deste trabalho visam avaliar e comparar a eficiência de duas atividades voltadas para a realização de testes de aceitação em um produto de software do nicho e-commerce com o intuito de identificar os pontos chaves de cada atividade e concluir qual produz melhores resultados nesse contexto.</p>  
+* <p align = "justify">Para a efetivação do objetivo proposto as técnicas a serem avaliadas são testes de aceitação automatizados e teste de aceitação beta, de forma a analisar se os resultados do teste beta divergem muito dos cenários montados para os testes automatizados.</p>  
+
+## 3.2 Objetivos Específicos
+* <p align = "justify">Definir ferramenta para realização dos testes automatizados  
+* <p align = "justify">Definir ambiente de realização do teste beta  
+* <p align = "justify">Elaborar cenários a serem utilizados nos dois tipos de testes  
+* <p align = "justify">Elaborar um checklist para comparação dos cenários criados pelos desenvolvedores e pelos cenários executados pelos usuários.  
+* <p align = "justify">Identificar quais cenários não foram identificados pelos desenvolvedores e, dessa forma, quais funcionalidades do software não foram corretamente testadas.   
+* <p align = "justify">Avaliar se a técnica de teste de aceitação automatizados condiz com os cenários executados pelos usuários.  
