@@ -11,7 +11,7 @@
 |Augusto Vilarins|[@augusto]()|
 |Felipe Osório|[@felipe72](https://github.com/felipe72)|
 |Gabriel Clímaco|[@gabrielsclimaco](https://github.com/gabrielsclimaco)|
-|Guilherme Sant'Ana|[@guilherme]()|
+|Guilherme Sant'Ana|[@GDSRS]()|
 |Gustavo Lopes|[@lopes05](https://github.com/lopes05)|
 |Halê Valente |[@halevalente](https://github.com/halevalente)|
 |Harrison Pedro|[@peddrro](https://github.com/peddrro)|
