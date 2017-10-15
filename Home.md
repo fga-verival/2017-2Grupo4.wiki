@@ -4,7 +4,7 @@
 
 |Nome|GitHub|
 |:---:|:---:|
-|Augusto Vilarins|[@augusto]()|
+|Augusto Vilarins|[@augustovilarins](https://github.com/augustovilarins)|
 |Felipe Osório|[@felipe72](https://github.com/felipe72)|
 |Gabriel Clímaco|[@gabrielsclimaco](https://github.com/gabrielsclimaco)|
 |Guilherme Sant'Ana|[@GDSRS](https://github.com/gdsrs)|
