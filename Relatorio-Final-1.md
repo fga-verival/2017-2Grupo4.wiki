@@ -14,15 +14,14 @@
 1.2. [Contexto](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-1#12-contexto)<br>
 1.3. [Problema](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-1#13-problema)<br>
 1.3.1. [Fishbone](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-1#131-fishbone)
-2. [Problema](https://github.com/fga-verival/2017-2Grupo4/wiki/Problema)
-3. [Objetivos](#3-objetivos)  
-3.1 [Objetivos Gerais](#31-objetivos-gerais)  
-3.2 [Objetivos Específicos](#32-objetivos-específicos)  
-4. [Questões de Pesquisa]()
-5. [Referencial Teórico]()
-6. [Propostas de Solução]()
-7. [Artefatos](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-1#7-artefatos)
-8. [Referências Bibliográficas]()
+2. [Objetivos](#2-objetivos)  
+2.1 [Objetivos Gerais](#21-objetivos-gerais)  
+2.2 [Objetivos Específicos](#22-objetivos-específicos)  
+3. [Questões de Pesquisa]()
+4. [Referencial Teórico]()
+5. [Propostas de Solução]()
+6. [Artefatos](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-1#6-artefatos)
+7. [Referências Bibliográficas]()
 
 # 1. Introdução
 
@@ -44,12 +43,12 @@
 <img src="https://i.imgur.com/V5YuikE.png" width=1000>
 <p align = "center"><b>Diagrama de Fishbone</b><br>
 
-# 3. Objetivos
-## 3.1 Objetivos Gerais
+# 2. Objetivos
+## 2.1 Objetivos Gerais
 * <p align = "justify">Os objetivos gerais deste trabalho visam avaliar e comparar a eficiência de duas atividades voltadas para a realização de testes de aceitação em um produto de software do nicho e-commerce com o intuito de identificar os pontos chaves de cada atividade e concluir qual produz melhores resultados nesse contexto.</p>  
 * <p align = "justify">Para a efetivação do objetivo proposto as técnicas a serem avaliadas são testes de aceitação automatizados e teste de aceitação beta, de forma a analisar se os resultados do teste beta divergem muito dos cenários montados para os testes automatizados.</p>  
 
-## 3.2 Objetivos Específicos
+## 2.2 Objetivos Específicos
 * <p align = "justify">Definir ferramenta para realização dos testes automatizados  
 * <p align = "justify">Definir ambiente de realização do teste beta  
 * <p align = "justify">Elaborar cenários a serem utilizados nos dois tipos de testes  
@@ -58,11 +57,11 @@
 * <p align = "justify">Avaliar se a técnica de teste de aceitação automatizados condiz com os cenários executados pelos usuários.  
 
 
-# 7. Artefatos
+# 6. Artefatos
 
 <p align = "justify"> Os artefatos serão abordados em três partes, artefatos de ferramenta, artefatos para testes beta e elaboração dos checklists para comparação de ambos os testes. O primeiro envolve o uso de uma ferramenta que seja capaz de simular um usuário navegando pelo sistema de forma a analisar se os resultados apresentados na tela são compatíveis com os resultados esperados do cenário. O segundo envolve a interação de usuários finais reais com o software, a fim de realizar uma atividade proposta que seja baseado em cenários montados para a ferramenta de teste automatizado. O terceiro envolve a análise e relatório dos resultados coletados nas duas etapas anteriores de forma comparativa, apontando possíveis falhas nos cenários montados. </p>
 
-## 7.1. Artefatos de ferramenta
+## 6.1. Artefatos de ferramenta
 
 <p align = "justify"> As ferramentas de testes automatizados de interface tem o objetivo de verificar se as etapas propostas de atividades no cenário levam aos resultados esperados para aquelas ações requisitadas. Esses cenários consistem de: </p>
 
@@ -72,7 +71,7 @@
 
 <p align = "justify"> Vários cenários podem ser criados, de forma a atender diversos comportamentos do usuário. Neste trabalho serão verificados cenários comuns em aplicações do ramo de e-commerce, de forma analisar quais cenários foram cumpridos ou não, e no caso negativo quais atividades falharam. </p>
 
-## 7.2. Artefatos para testes de usabilidade
+## 6.2. Artefatos para testes de usabilidade
 		
 <p align = "justify"> Os testes de usabilidade servem para avaliar se o público-alvo da aplicação interage de forma esperada com o produto construído através de tarefas propostas pelo avaliador. No caso, essas tarefas propostas seriam a execução dos cenários levantados nos testes automatizados, de forma que seja possível notar divergências no comportamento esperado e no executado pelo usuário. </p>
 <p align = "justify"> Nesses testes o avaliador é responsável por gerar relatórios do comportamento do usuário para cumprir as atividades, aonde tais relatórios podem envolver: </p>
@@ -84,7 +83,7 @@
 		
 <p align = "justify"> Esse relatório será utilizado como base para elaboração do artefato seguinte. </p>
 
-## 7.3. Artefatos da análise dos cenários envolvidos nos dois testes
+## 6.3. Artefatos da análise dos cenários envolvidos nos dois testes
 		
 <p align = "justify"> A análise dos artefatos levantados anteriormente de forma comparativa será efetuada e gerará um relatório no qual serão especificados: </p>
 
@@ -93,4 +92,4 @@
 * Análise desses relatórios e apontamento de divergências nos cenários
 * <p align = "justify"> Apontamento dos pontos problemáticos da aplicação a partir das divergências de comportamento do usuário em relação ao cenário esperado </p>
 
-# 8. Referências Bibliográficas
+# 7. Referências Bibliográficas
