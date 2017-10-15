@@ -6,6 +6,7 @@
 15/10/2017 | 0.2      | Diagrama de Fishbone | Harrison Pedro
 15/10/2017 | 0.3      | Objetivos | Guilherme Sant'Ana e Gustavo Lopes
 15/10/2017 | 0.4 | Artefatos | Gustavo Lopes, Guilherme Sant'Ana, Harrison Pedro, Naiara Andrade
+15/10/2017 | 0.5 | Questões de pesquisa | Gabriel Clímaco
 
 # Sumário
 
@@ -54,7 +55,14 @@
 * <p align = "justify">Elaborar cenários a serem utilizados nos dois tipos de testes  
 * <p align = "justify">Elaborar um checklist para comparação dos cenários criados pelos desenvolvedores e pelos cenários executados pelos usuários.  
 * <p align = "justify">Identificar quais cenários não foram identificados pelos desenvolvedores e, dessa forma, quais funcionalidades do software não foram corretamente testadas.   
-* <p align = "justify">Avaliar se a técnica de teste de aceitação automatizados condiz com os cenários executados pelos usuários.  
+* <p align = "justify">Avaliar se a técnica de teste de aceitação automatizados condiz com os cenários executados pelos usuários.
+
+# 3. Questões de pesquisa
+
+* <p align = "justify">Testes de aceitação orientadas a usuário apontam um número similar de falhas e defeitos em comparação com o número de falhas e defeitos apontados pelos testes de aceitação?</p>
+* <p align = "justify"> Utilizar apenas uma das técnicas de teste(aceitação automatizada ou orientada a usuário) é suficiente para garantir a qualidade do software? </p>
+* <p align = "justify">Qual das duas técnicas de teste tem um impacto maior sobre a qualidade final do produto de software?</p>
+
 
 
 # 6. Artefatos
