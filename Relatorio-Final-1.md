@@ -77,6 +77,11 @@ Os casos de testes devem elevar a probabilidade de detecção de erros, caso con
 
 <p align = "justify">Testes manuais também são essenciais para a construção de qualidade: testes de usabilidade e testes exploratórios precisam ser realizados continuamente ao longo do projeto. P. 83
 
+<p align = "justify">É um teste bem abrangente, pois envolve todas as camadas do sistema, dependendo da modelagem correta da base de dados, do funcionamento correto dos módulos internos do sistema, da integração entre eles e da interação do usuário com a interface. Portanto, escrever bons testes de aceitação que verifiquem adequadamente todos estes componentes é uma tarefa não-trivial que exige um bom conhecimento e experiência.
+
+<p align = "justify">A automação dos testes dá segurança à equipe para fazer alterações no código, seja por manutenção, refatoração ou até mesmo para adição de novas funcionalidades. Além disso, representar casos de teste através de programas possibilita a criação de testes mais elaborados e complexos, que poderão ser repetidos identicamente inúmeras vezes e a qualquer momento. (KON, BERNARDO)
+
+
 <p align = "justify">Os testes de aceitação devem ser executados quando o sistema estiver em modo de produção. O teste de aceitação manual normalmente é feito colocando um aplicativo em um ambiente de teste de aceitação de usuário (UAT), que é o mais parecido possível com a produção em configuração e em termos do estado do aplicativo - embora possa usar versões simuladas de qualquer serviço externo. O testador usa a interface de usuário padrão do aplicativo para realizar testes. Testes de aceitação automatizados devem ser executados de forma semelhante em um ambiente de produção, com o equipamento de teste interagindo com o aplicativo da mesma maneira que um usuário faria. P.86
 
 <p align = "justify">Os testes de aceitação automatizada possuem uma série de propriedades valiosas:
@@ -88,7 +93,14 @@ Os casos de testes devem elevar a probabilidade de detecção de erros, caso con
 
 <p align = "justify">Nos processos iterativos, o teste de aceitação é sempre seguido por alguns testes manuais sob a forma de testes exploratórios e testes de usabilidade. O papel de um testador neste processo não deve ser o teste de regressão do sistema, mas antes de tudo para garantir que os testes de aceitação validem genuinamente o comportamento do sistema provando manualmente que os critérios de aceitação são atendidos. (HUMBLE, FARLEY, 2011)
 
-<p align = "justify">O mais importante teste automatizado para escrever é o do caminho feliz. Toda história ou requisito deve ter pelo menos um teste de aceitação de caminho feliz. 
+<p align = "justify">O mais importante teste automatizado para escrever é o do caminho feliz. Toda história ou requisito deve ter pelo menos um teste de aceitação de caminho feliz. E caso se tenha tempo, caminhos alternativos e triste. A relevância do caminho feliz é para garantir que o sistema faça o que tem que fazer.
+
+
+<p align = "justify">Para a verificação de qualidade a norma NBR ISO/IEC 9126 representa a atual padronização mundial para a qualidade de produtos de software baseadas no níveis de características e subcaracterísticas. As características de qualidade do produto de software definidas na ISO 9126 podem ser usadas para especificar requisitos funcionais e não-funcionais do cliente e do usuário. Este descreve um modelo de qualidade do produto de software, composto de duas partes: qualidade interna e qualidade externa e qualidade em uso. A primeira parte do modelo especifica seis características para qualidade interna e externa, as quais são por sua vez subdivididas em subcaracterísticas. Estas subcaracterísticas são manifestadas externamente, quando o software é utilizado como parte de um sistema computacional, e são resultantes de atributos internos do software. As características definidas são aplicáveis a todo tipo de software. As características e subcaracterísticas fornecem terminologia consistente para tratar de qualidade do produto de software.
+
+<p align = "justify"><b>Funcionalidade</b> - Capacidade do produto de software de prover funções que atendam às necessidades explícitas e implícitas, quando o software estiver sendo utilizado sob condições especificadas.
+
+<p align = "justify"><b>Usabilidade</b> - Capacidade do produto de software de ser compreendido, aprendido, operado e atraente ao usuário, quando usado sob condições especificadas.
 
 # 5. Proposta de Solução
 
