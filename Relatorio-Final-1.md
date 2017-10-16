@@ -30,7 +30,7 @@
 
 ## 1.1. Tema
 
-<p align = "justify">O tema proposto é o de <b>Verificação de qualidade e comparação de testes de aceitação automatizados e beta aplicado a um software de e-commerce</b>.
+<p align = "justify">O tema proposto é o de <b>Verificação de qualidade e comparação de testes de aceitação automatizados e orientados a usuário aplicado a um software de e-commerce</b>.
 
 ## 1.2. Contexto
 
