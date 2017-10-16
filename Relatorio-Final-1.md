@@ -94,7 +94,19 @@ Os casos de testes devem elevar a probabilidade de detecção de erros, caso con
 
 <p align = "justify">Nos processos iterativos, o teste de aceitação é sempre seguido por alguns testes manuais sob a forma de testes exploratórios e testes de usabilidade. O papel de um testador neste processo não deve ser o teste de regressão do sistema, mas antes de tudo para garantir que os testes de aceitação validem genuinamente o comportamento do sistema provando manualmente que os critérios de aceitação são atendidos. (HUMBLE, FARLEY, 2011)
 
+
 <p align = "justify">O mais importante teste automatizado para escrever é o do caminho feliz. Toda história ou requisito deve ter pelo menos um teste de aceitação de caminho feliz segundo Humble e Farley (2008). E caso se tenha tempo, caminhos alternativos e triste. A relevância do caminho feliz é para garantir que o sistema faça o que tem que fazer.
+
+
+#### Teste de aceitação formal
+
+<p align = "justify">O teste de aceitação formal é um processo altamente gerenciado e costuma ser uma extensão do teste do sistema. Os testes são planejados e projetados com o mesmo cuidado e nível de detalhe do teste do sistema. Os casos de teste escolhidos devem ser um subconjunto dos que foram realizados no teste do sistema. É importante não se distanciar de nenhuma forma dos casos de teste escolhidos. Em muitas organizações, o teste de aceitação formal é totalmente automatizado.
+
+#### Teste de aceitação beta
+
+<p align = "justify">O teste beta é o menos controlado das três estratégias de teste de aceitação. Nesse tipo de teste, a quantidade de detalhes, os dados e a abordagem adotada são de inteira responsabilidade do testador individual. Cada testador é responsável por criar o próprio ambiente, selecionar os dados correspondentes e determinar as funções, os recursos ou as tarefas a serem exploradas. Cada um deles é responsável por identificar os próprios critérios que o levarão a aceitar ou rejeitar o sistema no seu estado atual.
+
+<p align = "justify">O teste beta é implementado por usuários finais, geralmente com pouco ou nenhum gerenciamento por parte da organização de desenvolvimento (ou outra que não seja do usuário final). Esse teste é o mais subjetivo de todas as estratégias de teste de aceitação.
 
 
 # 5. Proposta de Solução
@@ -149,3 +161,5 @@ Os casos de testes devem elevar a probabilidade de detecção de erros, caso con
 * <p align = "justify"> PRESSMAN, R. S. Engenharia de Software. São Paulo: Makron Books, 1995. 
 
 * <p align = "justify"> SOMMERVILLE, I. Engenharia de Software. 2003. 
+
+* [Conceito: Teste de aceitação](http://www.funpar.ufpr.br:8080/rup/process/workflow/test/co_accte.htm), Acessado dia 15 de Outubro de 2016
