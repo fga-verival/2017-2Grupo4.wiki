@@ -63,7 +63,11 @@
 * <p align = "justify"> Utilizar apenas uma das técnicas de teste(aceitação automatizada ou orientada a usuário) é suficiente para garantir a qualidade do software? </p>
 * <p align = "justify">Qual das duas técnicas de teste tem um impacto maior sobre a qualidade final do produto de software?</p>
 
+# 5. Proposta de Solução
 
+<p align = "justify">Como o software já está construído, a solução proposta se baseia em adquirir os artefatos gerados a partir da execução de testes de aceitação utilizando uma ferramenta automatizada. Esta primeira etapa envolve a criação de casos de teste que simula um usuário real executando as funções implementadas pela equipe de desenvolvimento. </p>
+<p align = "justify">Após a finalização desse passo, será realizado uma outra suíte de testes guiados pelo usuário. Nesta suíte de testes o usuário tentará passar por cenários parecidos com os testes de aceitação implementados na primeira etapa.</p>
+<p align = "justify">Em seguida, com ambos os conjuntos de dados em mãos, será realizado uma análise dos dois conjuntos com a finalidade de descoberta de possíveis falhas dos testes implementados.</p>
 
 # 6. Artefatos
 
