@@ -96,12 +96,6 @@ Os casos de testes devem elevar a probabilidade de detecção de erros, caso con
 <p align = "justify">O mais importante teste automatizado para escrever é o do caminho feliz. Toda história ou requisito deve ter pelo menos um teste de aceitação de caminho feliz. E caso se tenha tempo, caminhos alternativos e triste. A relevância do caminho feliz é para garantir que o sistema faça o que tem que fazer.
 
 
-<p align = "justify">Para a verificação de qualidade a norma NBR ISO/IEC 9126 representa a atual padronização mundial para a qualidade de produtos de software baseadas no níveis de características e subcaracterísticas. As características de qualidade do produto de software definidas na ISO 9126 podem ser usadas para especificar requisitos funcionais e não-funcionais do cliente e do usuário. Este descreve um modelo de qualidade do produto de software, composto de duas partes: qualidade interna e qualidade externa e qualidade em uso. A primeira parte do modelo especifica seis características para qualidade interna e externa, as quais são por sua vez subdivididas em subcaracterísticas. Estas subcaracterísticas são manifestadas externamente, quando o software é utilizado como parte de um sistema computacional, e são resultantes de atributos internos do software. As características definidas são aplicáveis a todo tipo de software. As características e subcaracterísticas fornecem terminologia consistente para tratar de qualidade do produto de software.
-
-<p align = "justify"><b>Funcionalidade</b> - Capacidade do produto de software de prover funções que atendam às necessidades explícitas e implícitas, quando o software estiver sendo utilizado sob condições especificadas.
-
-<p align = "justify"><b>Usabilidade</b> - Capacidade do produto de software de ser compreendido, aprendido, operado e atraente ao usuário, quando usado sob condições especificadas.
-
 # 5. Proposta de Solução
 
 <p align = "justify">Como o software já está construído, a solução proposta se baseia em adquirir os artefatos gerados a partir da execução de testes de aceitação utilizando uma ferramenta automatizada. Esta primeira etapa envolve a criação de casos de teste que simula um usuário real executando as funções implementadas pela equipe de desenvolvimento. </p>
