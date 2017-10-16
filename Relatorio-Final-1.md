@@ -63,12 +63,6 @@
 * <p align = "justify"> Utilizar apenas uma das técnicas de teste(aceitação automatizada ou orientada a usuário) é suficiente para garantir a qualidade do software? </p>
 * <p align = "justify">Qual das duas técnicas de teste tem um impacto maior sobre a qualidade final do produto de software?</p>
 
-# 5. Proposta de Solução
-
-<p align = "justify">Como o software já está construído, a solução proposta se baseia em adquirir os artefatos gerados a partir da execução de testes de aceitação utilizando uma ferramenta automatizada. Esta primeira etapa envolve a criação de casos de teste que simula um usuário real executando as funções implementadas pela equipe de desenvolvimento. </p>
-<p align = "justify">Após a finalização desse passo, será realizado uma outra suíte de testes guiados pelo usuário. Nesta suíte de testes o usuário tentará passar por cenários parecidos com os testes de aceitação implementados na primeira etapa.</p>
-<p align = "justify">Em seguida, com ambos os conjuntos de dados em mãos, será realizado uma análise dos dois conjuntos com a finalidade de descoberta de possíveis falhas dos testes implementados.</p>
-
 # 4. Referencial Teórico
 
 <i>“A medida que as máquinas se tornam cada vez mais eficientes e perfeitas, fica claro que a imperfeição é uma grandeza do homem.” ~ Ernst Fischer</i>
@@ -87,13 +81,19 @@ Os casos de testes devem elevar a probabilidade de detecção de erros, caso con
 <p align = "justify">Os testes de aceitação automatizada possuem uma série de propriedades valiosas:
 
 * <p align = "justify">Eles tornam o <i>loop</i> de feedback mais rápido: os desenvolvedores podem executar testes automatizados para descobrir se eles completaram um requisito particular sem ter que testar.
-Reduzem a carga de trabalho nos testadores.
+* <p align = "justify">Reduzem a carga de trabalho nos testadores.
 * <p align = "justify">Eles liberam testadores para se concentrar em testes exploratórios e de maior valor atividades em vez de tarefas repetitivas.
 * <p align = "justify">Seus testes de aceitação representam um conjunto de teste de regressão poderoso. Os testes de regressão serve para confirmar que quando uma mudança é feita não atrapalha a execução de nenhuma funcionalidade.
 
 <p align = "justify">Nos processos iterativos, o teste de aceitação é sempre seguido por alguns testes manuais sob a forma de testes exploratórios e testes de usabilidade. O papel de um testador neste processo não deve ser o teste de regressão do sistema, mas antes de tudo para garantir que os testes de aceitação validem genuinamente o comportamento do sistema provando manualmente que os critérios de aceitação são atendidos. (HUMBLE, FARLEY, 2011)
 
 <p align = "justify">O mais importante teste automatizado para escrever é o do caminho feliz. Toda história ou requisito deve ter pelo menos um teste de aceitação de caminho feliz. 
+
+# 5. Proposta de Solução
+
+<p align = "justify">Como o software já está construído, a solução proposta se baseia em adquirir os artefatos gerados a partir da execução de testes de aceitação utilizando uma ferramenta automatizada. Esta primeira etapa envolve a criação de casos de teste que simula um usuário real executando as funções implementadas pela equipe de desenvolvimento. </p>
+<p align = "justify">Após a finalização desse passo, será realizado uma outra suíte de testes guiados pelo usuário. Nesta suíte de testes o usuário tentará passar por cenários parecidos com os testes de aceitação implementados na primeira etapa.</p>
+<p align = "justify">Em seguida, com ambos os conjuntos de dados em mãos, será realizado uma análise dos dois conjuntos com a finalidade de descoberta de possíveis falhas dos testes implementados.</p>
 
 # 6. Artefatos
 
