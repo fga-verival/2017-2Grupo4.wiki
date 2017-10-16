@@ -136,8 +136,8 @@ Reduzem a carga de trabalho nos testadores.
 
 * <p align = "justify"> BERNARDO, P. C., KON, F. A importância dos Testes Automatizados. 2008. Engenharia de Software Magazine.
 
-* <p align = "justify"> HUMBLE, J., FARLEY, D. Continuous Delivery - Reliable Software Releases through Build, Test and Deployment Automation, Pearson Education, 2011.
+* <p align = "justify"> HUMBLE, J., FARLEY, D. Continuous Delivery - Reliable Software Releases through Build, Test and Deployment Automation. Pearson Education, 2011.
 
-* <p align = "justify"> PRESSMAN
+* <p align = "justify"> PRESSMAN, R. S. Engenharia de Software. São Paulo: Makron Books, 1995. 
 
-* <p align = "justify"> 
+* <p align = "justify"> SOMMERVILLE, I. Engenharia de Software. 2003. 
