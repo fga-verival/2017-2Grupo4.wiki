@@ -129,9 +129,9 @@ Os casos de testes devem elevar a probabilidade de detecção de erros, caso con
 
 <p align = "justify"> Vários cenários podem ser criados, de forma a atender diversos comportamentos do usuário. Neste trabalho serão verificados cenários comuns em aplicações do ramo de e-commerce, de forma analisar quais cenários foram cumpridos ou não, e no caso negativo quais atividades falharam. </p>
 
-## 6.2. Artefatos de testes de aceitação guiados por usuário
+## 6.2. Artefatos de testes de aceitação orientados por usuário
 		
-<p align = "justify"> Os testes de aceitação guiados por usuário servem para avaliar se o público-alvo da aplicação interage de forma esperada com um produto similar com o de produção através de tarefas propostas pelo avaliador. No caso, essas tarefas propostas seriam a execução dos cenários levantados nos testes automatizados, de forma que seja possível notar divergências no comportamento esperado e no executado pelo usuário.
+<p align = "justify"> Os testes de aceitação orientados por usuário servem para avaliar se o público-alvo da aplicação interage de forma esperada com um produto similar com o de produção através de tarefas propostas pelo avaliador. No caso, essas tarefas propostas seriam a execução dos cenários levantados nos testes automatizados, de forma que seja possível notar divergências no comportamento esperado e no executado pelo usuário.
  </p>
 <p align = "justify"> Nesses testes o avaliador é responsável por gerar relatórios do comportamento do usuário para cumprir as atividades, aonde tais relatórios podem envolver: </p>
 
