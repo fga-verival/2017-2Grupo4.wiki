@@ -69,6 +69,32 @@
 <p align = "justify">Após a finalização desse passo, será realizado uma outra suíte de testes guiados pelo usuário. Nesta suíte de testes o usuário tentará passar por cenários parecidos com os testes de aceitação implementados na primeira etapa.</p>
 <p align = "justify">Em seguida, com ambos os conjuntos de dados em mãos, será realizado uma análise dos dois conjuntos com a finalidade de descoberta de possíveis falhas dos testes implementados.</p>
 
+# 4. Referencial Teórico
+
+<i>“A medida que as máquinas se tornam cada vez mais eficientes e perfeitas, fica claro que a imperfeição é uma grandeza do homem.” ~ Ernst Fischer</i>
+
+<p align = "justify">Segundo Pressman (1995), na fase de testes, os engenheiros executam uma série de atividades que consistem em varrer o software criado a procura de qualquer tipo de erro ou falha na codificação, que possam vir a interferir no correto funcionamento do aplicativo. O teste é responsável por detectar o maior número possível de erros, pois encontrar todos é praticamente impossível. Os testes de software são responsáveis por executar o software utilizando valores reais, com a finalidade de encontrar erros. Caso os testes sejam realizados e nenhuma falha seja descoberta, provavelmente, os casos de testes não foram bem elaborados.
+Os casos de testes devem elevar a probabilidade de detecção de erros, caso contrário, os testes não serão bem sucedidos. Pressman (1995) defende ainda que o teste bem sucedido, além de apontar falhas ainda não constatadas, deve fazer isso com o mínimo tempo e esforço.
+
+<p align = "justify">Toda a fase de teste de um software refere-se ao (V&V) ou verificação e validação. A verificação consiste em atividades que garantem que as funções do sistema tenham sido implementadas corretamente, e a validação em verificar que o software corresponde às expectativas do cliente (PRESSMAN, 1995). Segundo Sommerville (2003), os testes de validação ou verificação são responsáveis por constatar se o sistema desenvolvido está realmente de acordo com as especificações fornecidas pelo cliente e se satisfaz as suas necessidades.
+
+<p align = "justify">Testar é uma atividade que envolve todo o time, e deve ser feito desde o início do projeto. Construir qualidade significa escrever testes automatizados nos diversos níveis (unidade, componente e aceitação) e executá-los  como parte da implementação, que é acionada sempre que uma mudança é feita.
+
+<p align = "justify">Testes manuais também são essenciais para a construção de qualidade: testes de usabilidade e testes exploratórios precisam ser realizados continuamente ao longo do projeto. P. 83
+
+<p align = "justify">Os testes de aceitação devem ser executados quando o sistema estiver em modo de produção. O teste de aceitação manual normalmente é feito colocando um aplicativo em um ambiente de teste de aceitação de usuário (UAT), que é o mais parecido possível com a produção em configuração e em termos do estado do aplicativo - embora possa usar versões simuladas de qualquer serviço externo. O testador usa a interface de usuário padrão do aplicativo para realizar testes. Testes de aceitação automatizados devem ser executados de forma semelhante em um ambiente de produção, com o equipamento de teste interagindo com o aplicativo da mesma maneira que um usuário faria. P.86
+
+<p align = "justify">Os testes de aceitação automatizada possuem uma série de propriedades valiosas:
+
+* <p align = "justify">Eles tornam o <i>loop</i> de feedback mais rápido: os desenvolvedores podem executar testes automatizados para descobrir se eles completaram um requisito particular sem ter que testar.
+Reduzem a carga de trabalho nos testadores.
+* <p align = "justify">Eles liberam testadores para se concentrar em testes exploratórios e de maior valor atividades em vez de tarefas repetitivas.
+* <p align = "justify">Seus testes de aceitação representam um conjunto de teste de regressão poderoso. Os testes de regressão serve para confirmar que quando uma mudança é feita não atrapalha a execução de nenhuma funcionalidade.
+
+<p align = "justify">Nos processos iterativos, o teste de aceitação é sempre seguido por alguns testes manuais sob a forma de testes exploratórios e testes de usabilidade. O papel de um testador neste processo não deve ser o teste de regressão do sistema, mas antes de tudo para garantir que os testes de aceitação validem genuinamente o comportamento do sistema provando manualmente que os critérios de aceitação são atendidos. (HUMBLE, FARLEY, 2011)
+
+<p align = "justify">O mais importante teste automatizado para escrever é o do caminho feliz. Toda história ou requisito deve ter pelo menos um teste de aceitação de caminho feliz. 
+
 # 6. Artefatos
 
 <p align = "justify"> Os artefatos serão abordados em três partes, artefatos de ferramenta, artefatos para testes de aceitação orientados a usuário e artefato de comparação das duas técnicas. O primeiro envolve o uso de uma ferramenta que seja capaz de simular um usuário navegando pelo sistema de forma a analisar se os resultados apresentados na tela são compatíveis com os resultados esperados do cenário. O segundo envolve a interação de usuários finais reais com o software, a fim de realizar uma atividade proposta que seja baseado nos cenários montados anteriormente. O terceiro envolve a análise e relatório dos resultados coletados nas duas etapas anteriores de forma comparativa, apontando possíveis falhas nos cenários montados. </p>
@@ -107,3 +133,11 @@
 * <p align = "justify"> Apontamento dos pontos problemáticos da aplicação a partir das divergências de comportamento do usuário em relação ao cenário esperado </p>
 
 # 7. Referências Bibliográficas
+
+* <p align = "justify"> BERNARDO, P. C., KON, F. A importância dos Testes Automatizados. 2008. Engenharia de Software Magazine.
+
+* <p align = "justify"> HUMBLE, J., FARLEY, D. Continuous Delivery - Reliable Software Releases through Build, Test and Deployment Automation, Pearson Education, 2011.
+
+* <p align = "justify"> PRESSMAN
+
+* <p align = "justify"> 
