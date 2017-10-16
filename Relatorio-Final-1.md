@@ -7,6 +7,7 @@
 15/10/2017 | 0.3      | Objetivos | Guilherme Sant'Ana e Gustavo Lopes
 15/10/2017 | 0.4 | Artefatos | Gustavo Lopes, Guilherme Sant'Ana, Harrison Pedro, Naiara Andrade
 15/10/2017 | 0.5 | Questões de pesquisa | Gabriel Clímaco
+15/10/2017 | 0.6 | Solução Proposta | Felipe Osório
 
 # Sumário
 
