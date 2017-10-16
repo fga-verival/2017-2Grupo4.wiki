@@ -119,7 +119,7 @@ Os casos de testes devem elevar a probabilidade de detecção de erros, caso con
 
 <p align = "justify"> Os artefatos serão abordados em três partes, artefatos de ferramenta, artefatos para testes de aceitação orientados a usuário e artefato de comparação das duas técnicas. O primeiro envolve o uso de uma ferramenta que seja capaz de simular um usuário navegando pelo sistema de forma a analisar se os resultados apresentados na tela são compatíveis com os resultados esperados do cenário. O segundo envolve a interação de usuários finais reais com o software, a fim de realizar uma atividade proposta que seja baseado nos cenários montados anteriormente. O terceiro envolve a análise e relatório dos resultados coletados nas duas etapas anteriores de forma comparativa, apontando possíveis falhas nos cenários montados. </p>
 
-## 6.1. Artefatos de ferramenta
+## 6.1. Artefatos de testes de aceitação automatizados
 
 <p align = "justify"> As ferramentas de testes automatizados de interface tem o objetivo de verificar se as etapas propostas de atividades no cenário levam aos resultados esperados para aquelas ações requisitadas. Esses cenários consistem de: </p>
 
@@ -129,7 +129,7 @@ Os casos de testes devem elevar a probabilidade de detecção de erros, caso con
 
 <p align = "justify"> Vários cenários podem ser criados, de forma a atender diversos comportamentos do usuário. Neste trabalho serão verificados cenários comuns em aplicações do ramo de e-commerce, de forma analisar quais cenários foram cumpridos ou não, e no caso negativo quais atividades falharam. </p>
 
-## 6.2. Artefatos para testes de aceitação guiados por usuário
+## 6.2. Artefatos de testes de aceitação guiados por usuário
 		
 <p align = "justify"> Os testes de aceitação guiados por usuário servem para avaliar se o público-alvo da aplicação interage de forma esperada com um produto similar com o de produção através de tarefas propostas pelo avaliador. No caso, essas tarefas propostas seriam a execução dos cenários levantados nos testes automatizados, de forma que seja possível notar divergências no comportamento esperado e no executado pelo usuário.
  </p>
