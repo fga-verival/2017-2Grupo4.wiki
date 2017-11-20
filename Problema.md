@@ -1,2 +1,0 @@
-# Problema
-<p align = "justify"> No desenvolvimento de um software em ambiente de Universidade e de graduação, os estudantes, em geral, trabalham mais orientados a funcionalidades e a entrega do produto à qualidade do software e completude do mesmo. Com isso em mente, decidimos realizar uma tarefa de verificação e validação em um dos softwares desenvolvidos pelos alunos na matéria de <i>Desenho de Software</i>, com intuito de elevar a qualidade do software através da análise e aplicação de técnicas vistas na matéria de <i>Verificação e Validação de Software</i>.
