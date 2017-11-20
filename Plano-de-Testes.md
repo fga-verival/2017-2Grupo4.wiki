@@ -1,3 +1,4 @@
+```rb
 Feature: User wants to create an account
 
 Scenario: User successfully creates an account
@@ -22,3 +23,4 @@ Scenario: User adds an italian food
 	And I press "Adicionar ao carrinho"
 	And I press "Itens no carrinho"
 	Then I should see "Preço Total:"
+```
