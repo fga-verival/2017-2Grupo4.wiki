@@ -4,6 +4,6 @@
 
 ## Plano de Testes 
 
-* [Plano de Testes]()
+* [Plano de Testes](https://github.com/fga-verival/2017-2Grupo4/wiki/Plano-de-Testes)
 
 * [Relatório de Testes]()
