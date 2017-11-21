@@ -29,7 +29,9 @@
 
 ## 2.1. Elaborar plano de testes
 
-<p align = "justify"> Essa atividade consistiu na elaboração do plano de testes que foi utilizado como base para elaboração dos testes de aceitação automatizados e forneceu os cenários propostos para execução por parte do usuário na etapa de realização dos testes de aceitação orientados a usuário. Este plano está detalhado [aqui](https://github.com/fga-verival/2017-2Grupo4/wiki/Plano-de-testes). </p>
+<p align = "justify"> Essa atividade consistiu na elaboração do plano de testes que foi utilizado como base para elaboração dos testes de aceitação automatizados e forneceu os cenários propostos para execução por parte do usuário na etapa de realização dos testes de aceitação orientados a usuário. </p>  
+
+Este plano está detalhado [aqui](https://github.com/fga-verival/2017-2Grupo4/wiki/Plano-de-testes).
 
 ## 2.2. Realizar teste de aceitação automatizado
 
