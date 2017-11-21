@@ -48,8 +48,9 @@
 
 <p align = "justify">  Essa etapa consistiu em estabelecer os tipos de usuário que utilizarão o software após o lançamento. Estes perfis nos auxiliaram a selecionar os usuário corretos para realização dos testes de aceitação orientados a usuário no produto escolhido. Para o trabalho analisado é necessário encontrar usuários que realizam compras online, não sendo importante a frequência em que ocorrem tais compras. </p>
 
-
 ### 2.3.2. Preparar ambiente
+
+<p align = "justify"> A etapa de preparação do ambiente consiste em organizar os insumos necessários para realização de tais testes, como: equipe responsável por conduzir o teste junto ao usuário, equipamentos necessários, atividades que deverão ser executadas, tempo de execução do teste e de cada atividade. </p>
 
 ### 2.3.3. Recrutar usuário
 
