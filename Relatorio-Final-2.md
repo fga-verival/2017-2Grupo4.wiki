@@ -22,9 +22,13 @@ explicar um pouco sobre o mesmo
 
 ## 2.1. Realizar teste de aceitação automatizado
 
-### 2.1.1
+![Processo1](https://i.imgur.com/hv8YDh0.png)
 
-### 2.1.2 Até o fim das tarefas deste processo
+### 2.1.1. Escolher ferramenta
+
+### 2.1.2. Escrever cenários na linguagem da ferramenta
+
+### 2.1.2. Executar testes
 
 ## 2.2. Realizar teste de aceitação orientado a usuário
 
