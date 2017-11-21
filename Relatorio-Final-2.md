@@ -85,6 +85,4 @@ Este plano está detalhado [aqui](https://github.com/fga-verival/2017-2Grupo4/wi
 
 # 4. Conclusão
 
-- tentando responder as questões de pesquisa
-
 # 5. Referências Bibliográficas
