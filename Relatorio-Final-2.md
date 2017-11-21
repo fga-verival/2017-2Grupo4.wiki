@@ -46,6 +46,9 @@
 
 ### 2.3.1. Definir perfil do usuário
 
+<p align = "justify">  Essa etapa consistiu em estabelecer os tipos de usuário que utilizarão o software após o lançamento. Estes perfis nos auxiliaram a selecionar os usuário corretos para realização dos testes de aceitação orientados a usuário no produto escolhido. Para o trabalho analisado é necessário encontrar usuários que realizam compras online, não sendo importante a frequência em que ocorrem tais compras. </p>
+
+
 ### 2.3.2. Preparar ambiente
 
 ### 2.3.3. Recrutar usuário
