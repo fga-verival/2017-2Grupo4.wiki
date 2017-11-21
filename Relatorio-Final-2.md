@@ -56,17 +56,21 @@ Este plano está detalhado [aqui](https://github.com/fga-verival/2017-2Grupo4/wi
 
 ### 2.3.1. Definir perfil do usuário
 
-<p align = "justify">  Essa etapa consistiu em estabelecer os tipos de usuário que utilizarão o software após o lançamento. Estes perfis nos auxiliaram a selecionar os usuário corretos para realização dos testes de aceitação orientados a usuário no produto escolhido. Para o trabalho analisado é necessário encontrar usuários que realizam compras online, não sendo importante a frequência em que ocorrem tais compras. </p>
+<p align = "justify">  Essa etapa consiste em estabelecer os tipos de usuário que utilizarão o software após o lançamento. Estes perfis nos auxiliaram a selecionar os usuário corretos para realização dos testes de aceitação orientados a usuário no produto escolhido. Para o trabalho analisado foi necessário encontrar usuários que realizam compras online, não sendo importante a frequência em que ocorrem tais compras. </p>
 
 ### 2.3.2. Preparar ambiente
 
-<p align = "justify"> A etapa de preparação do ambiente consiste em organizar os insumos necessários para realização de tais testes, como: equipe responsável por conduzir o teste junto ao usuário, equipamentos necessários, atividades que deverão ser executadas, tempo de execução do teste e de cada atividade. </p>
+<p align = "justify"> A etapa de preparação do ambiente consiste em organizar os insumos necessários para realização de tais testes, como: equipe responsável por conduzir o teste junto ao usuário, equipamentos necessários, atividades que devem ser executadas, tempo de execução do teste e de cada atividade. </p>
 
 ### 2.3.3. Recrutar usuário
 
-<p align = "justify"> Esta etapa refere-se ao processo de escolha dos usuários que deverão executar os testes baseados no perfil estabelecido nas etapas anteriores. </p>
+<p align = "justify"> Esta etapa refere-se ao processo de escolha dos usuários que iriam executar os testes baseados no perfil estabelecido nas etapas anteriores. </p>
 
 ### 2.3.4. Realizar Testes
+
+<p align = "justify">  Esta etapa consiste em apresentar ao usuário o sistema desenvolvido e atribuir tarefas para que este as execute. Durante esse processo os membros da equipe responsáveis por guiar a execução dos testes devem tomar notas sobre as dificuldades enfrentadas pelos usuários durante cada atividade. Os membros da equipe devem ser divididos em papéis onde cada um deve ser responsável por analisar um aspecto diferente da execução dos testes, como expressões do usuário, se o usuário seguiu o melhor caminho e caso ele não tenha completado a atividade em qual ponto o usuário desviou o caminho. </p>
+<p align = "justify">  Ao final da atividade é gerado o relatório de teste de aceitação executado pelo usuário. </p>
+
 
 ## 2.4. Realizar análisse comparativa dos testes
 
