@@ -2,9 +2,10 @@
 
 1. [Introdução](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#1-introdu%C3%A7%C3%A3o)
 2. [Processo](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#2-introdu%C3%A7%C3%A3o)   
-2.1. [Realizar teste de aceitação automatizado](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#21-realizar-teste-de-aceitação-automatizado)   
-2.2. [Realizar teste de aceitação orientado a usuário](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#22-realizar-teste-de-aceitação-orientado-a-usuário)   
-2.3. [Realizar análise comparativa dos testes](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#23-realizar-análise-comparativa-dos-testes)
+2.1. [Elaborar plano de testes](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#21-elaborar-plano-de-testes)   
+2.2. [Realizar teste de aceitação automatizado](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#22-realizar-teste-de-aceitação-automatizado)   
+2.3. [Realizar teste de aceitação orientado a usuário](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#23-realizar-teste-de-aceitação-orientado-a-usuário)   
+2.4. [Realizar análise comparativa dos testes](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#24-realizar-análise-comparativa-dos-testes)
 3. [Conclusão](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#3-conclusão)
 4. [Referências Bibliográficas](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#3-referências-bibliográficas)
 
@@ -17,38 +18,47 @@
 # 2. Processo
 
 ![Processo](https://i.imgur.com/AYeile9.png)
+ 
+O processo acima descreve como o processo foi realizado de forma que são detalhadas suas atividades e micro-processos, e os respectivos artefatos de saída. Os próximos tópicos têm o objetivo de detalhar cada etapa do mesmo.
 
-explicar um pouco sobre o mesmo
+## 2.1. Elaborar plano de testes
 
-## 2.1. Realizar teste de aceitação automatizado
+## 2.2. Realizar teste de aceitação automatizado
 
 ![Processo1](https://i.imgur.com/X7g2nNw.png)
 
-### 2.1.1. Escolher ferramenta
+### 2.2.1. Escolher ferramenta
 
-### 2.1.2. Escrever cenários na linguagem da ferramenta
+Essa etapa consiste na escolha da ferramenta a ser utilizada para realização dos testes de aceitação automatizados. Alguns critérios para escolha da ferramenta foram a linguagem utilizada e experiência dos integrantes do grupo com as mesmas, ao levar em conta tais aspectos foi escolhida a ferramenta Cucumber que é um pacote para o framework Ruby on Rails no qual foi desenvolvido o software.
 
-### 2.1.2. Executar testes
+### 2.2.2. Escrever cenários na linguagem da ferramenta
 
-## 2.2. Realizar teste de aceitação orientado a usuário
+Essa etapa consiste na transição dos cenários presentes no plano de teste para a linguagem da ferramenta adotada, de forma a gerar os arquivos necessários para execução dos testes automatizados.
+
+### 2.2.2. Executar testes
+
+Essa etapa consiste em rodar os testes utilizando a ferramenta adotada de forma que um relatório seja gerado em relação aos cenários elaborados aplicados à aplicação utilizada para realização da pesquisa.
+
+
+## 2.3. Realizar teste de aceitação orientado a usuário
 
 ![Processo2](https://i.imgur.com/QlTjsGU.png)
 
-### 2.2.1. Definir perfil do usuário
+### 2.3.1. Definir perfil do usuário
 
-### 2.2.2. Preparar ambiente
+### 2.3.2. Preparar ambiente
 
-### 2.2.3. Recrutar usuário
+### 2.3.3. Recrutar usuário
 
-### 2.2.4. Realizar Testes
+### 2.3.4. Realizar Testes
 
-## 2.3. Realizar análisse comparativa dos testes
+## 2.4. Realizar análisse comparativa dos testes
 
-### 2.3.1 Falar um pouco dos resultados de 2.1
+### 2.4.1 Falar um pouco dos resultados de 2.1
 
-### 2.3.2 Falar um pouco dos resultados de 2.2
+### 2.4.2 Falar um pouco dos resultados de 2.2
 
-### 2.3.3 Comparação dos resultados, possíveis justificativas, etc
+### 2.4.3 Comparação dos resultados, possíveis justificativas, etc
 
 # 3. Conclusão
 
