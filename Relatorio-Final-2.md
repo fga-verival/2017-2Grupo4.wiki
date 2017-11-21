@@ -12,8 +12,9 @@
 2.2. [Realizar teste de aceitação automatizado](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#22-realizar-teste-de-aceitação-automatizado)   
 2.3. [Realizar teste de aceitação orientado a usuário](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#23-realizar-teste-de-aceitação-orientado-a-usuário)   
 2.4. [Realizar análise comparativa dos testes](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#24-realizar-análise-comparativa-dos-testes)
-3. [Conclusão](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#3-conclusão)
-4. [Referências Bibliográficas](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#3-referências-bibliográficas)
+3. [Resultados](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#3-resultados)
+4. [Conclusão](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#4-conclusão)
+5. [Referências Bibliográficas](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#5-referências-bibliográficas)
 
 # 1. Introdução
 
@@ -80,8 +81,10 @@ Este plano está detalhado [aqui](https://github.com/fga-verival/2017-2Grupo4/wi
 
 ### 2.4.3 Comparação dos resultados, possíveis justificativas, etc
 
-# 3. Conclusão
+# 3. Resultados
+
+# 4. Conclusão
 
 - tentando responder as questões de pesquisa
 
-# 4. Referências Bibliográficas
+# 5. Referências Bibliográficas
