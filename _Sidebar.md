@@ -1,6 +1,8 @@
-## Relatório
+## Relatórios
 
 * [Relatório Final 01](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-1)
+
+* [Relatório Final 02](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2)
 
 ## Plano de Testes 
 
