@@ -16,7 +16,7 @@
 
 # 2. Processo
 
-![Processo](https://i.imgur.com/FDebnSI.png)
+![Processo](https://i.imgur.com/AYeile9.png)
 
 explicar um pouco sobre o mesmo
 
