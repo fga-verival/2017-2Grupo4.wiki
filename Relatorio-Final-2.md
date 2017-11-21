@@ -1,3 +1,9 @@
+**Histórico de Revisão**
+
+**Data** | **Versão** | **Descrição** | **Autor(es)**
+---------|------------|---------------|---------------
+21/11/2017 | 0.1      | Tópico de processo | Gustavo Lopes e Guilherme Sant'Ana
+
 # Sumário
 
 1. [Introdução](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#1-introdu%C3%A7%C3%A3o)
@@ -53,6 +59,8 @@
 <p align = "justify"> A etapa de preparação do ambiente consiste em organizar os insumos necessários para realização de tais testes, como: equipe responsável por conduzir o teste junto ao usuário, equipamentos necessários, atividades que deverão ser executadas, tempo de execução do teste e de cada atividade. </p>
 
 ### 2.3.3. Recrutar usuário
+
+<p align = "justify"> Esta etapa refere-se ao processo de escolha dos usuários que deverão executar os testes baseados no perfil estabelecido nas etapas anteriores. </p>
 
 ### 2.3.4. Realizar Testes
 
