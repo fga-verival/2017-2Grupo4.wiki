@@ -10,9 +10,9 @@
 
 # 1. Introdução
 
-## Problema
+## 1.1. Problema
 
-## Objetivos
+## 1.2. Objetivos
 
 # 2. Processo
 
