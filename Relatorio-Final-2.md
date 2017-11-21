@@ -16,6 +16,8 @@
 
 # 2. Processo
 
+Colocar imagem do processo e explicar um pouco sobre o mesmo
+
 ## 2.1. Realizar teste de aceitação automatizado
 
 ### 2.1.1
