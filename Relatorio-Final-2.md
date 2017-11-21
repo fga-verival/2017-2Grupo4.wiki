@@ -19,7 +19,7 @@
 
 ![Processo](https://i.imgur.com/AYeile9.png)
  
-O processo acima descreve como o processo foi realizado de forma que são detalhadas suas atividades e micro-processos, e os respectivos artefatos de saída. Os próximos tópicos têm o objetivo de detalhar cada etapa do mesmo.
+<p align = "justify"> O processo acima descreve como o processo foi realizado de forma que são detalhadas suas atividades e micro-processos, e os respectivos artefatos de saída. Os próximos tópicos têm o objetivo de detalhar cada etapa do mesmo. </p>
 
 ## 2.1. Elaborar plano de testes
 
@@ -29,15 +29,15 @@ O processo acima descreve como o processo foi realizado de forma que são detalh
 
 ### 2.2.1. Escolher ferramenta
 
-Essa etapa consiste na escolha da ferramenta a ser utilizada para realização dos testes de aceitação automatizados. Alguns critérios para escolha da ferramenta foram a linguagem utilizada e experiência dos integrantes do grupo com as mesmas, ao levar em conta tais aspectos foi escolhida a ferramenta Cucumber que é um pacote para o framework Ruby on Rails no qual foi desenvolvido o software.
+<p align = "justify"> Essa etapa consiste na escolha da ferramenta a ser utilizada para realização dos testes de aceitação automatizados. Alguns critérios para escolha da ferramenta foram a linguagem utilizada e experiência dos integrantes do grupo com as mesmas, ao levar em conta tais aspectos foi escolhida a ferramenta Cucumber que é um pacote para o framework Ruby on Rails no qual foi desenvolvido o software. </p>
 
 ### 2.2.2. Escrever cenários na linguagem da ferramenta
 
-Essa etapa consiste na transição dos cenários presentes no plano de teste para a linguagem da ferramenta adotada, de forma a gerar os arquivos necessários para execução dos testes automatizados.
+<p align = "justify"> Essa etapa consiste na transição dos cenários presentes no plano de teste para a linguagem da ferramenta adotada, de forma a gerar os arquivos necessários para execução dos testes automatizados. </p>
 
 ### 2.2.2. Executar testes
 
-Essa etapa consiste em rodar os testes utilizando a ferramenta adotada de forma que um relatório seja gerado em relação aos cenários elaborados aplicados à aplicação utilizada para realização da pesquisa.
+<p align = "justify"> Essa etapa consiste em rodar os testes utilizando a ferramenta adotada de forma que um relatório seja gerado em relação aos cenários elaborados aplicados à aplicação utilizada para realização da pesquisa. </p>
 
 
 ## 2.3. Realizar teste de aceitação orientado a usuário
