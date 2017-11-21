@@ -6,6 +6,8 @@
 
 ## Plano de Testes 
 
-* [Plano de Testes de aceitação automatizados](https://github.com/fga-verival/2017-2Grupo4/wiki/Plano-de-Testes)
+* [Plano de testes](https://github.com/fga-verival/2017-2Grupo4/wiki/Plano-de-testes)
+
+* [Cenários de testes automatizados](https://github.com/fga-verival/2017-2Grupo4/wiki/Cenários-de-testes-automatizados)
 
 * [Relatório de Testes de aceitação orientados a usuário](https://github.com/fga-verival/2017-2Grupo4/wiki/Relatório-de-Testes-de-aceitação-orientados-a-usuário)
