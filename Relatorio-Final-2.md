@@ -32,7 +32,15 @@ explicar um pouco sobre o mesmo
 
 ## 2.2. Realizar teste de aceitação orientado a usuário
 
-### 2.2.1 Até o fim das tarefas deste processo....
+![Processo2](https://i.imgur.com/QlTjsGU.png)
+
+### 2.2.1. Definir perfil do usuário
+
+### 2.2.2. Preparar ambiente
+
+### 2.2.3. Recrutar usuário
+
+### 2.2.4. Realizar Testes
 
 ## 2.3. Realizar análisse comparativa dos testes
 
