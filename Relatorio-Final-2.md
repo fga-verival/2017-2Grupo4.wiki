@@ -22,7 +22,7 @@ explicar um pouco sobre o mesmo
 
 ## 2.1. Realizar teste de aceitação automatizado
 
-![Processo1](https://i.imgur.com/hv8YDh0.png)
+![Processo1](https://i.imgur.com/X7g2nNw.png)
 
 ### 2.1.1. Escolher ferramenta
 
