@@ -16,7 +16,9 @@
 
 # 2. Processo
 
-Colocar imagem do processo e explicar um pouco sobre o mesmo
+![Processo](https://i.imgur.com/FDebnSI.png)
+
+explicar um pouco sobre o mesmo
 
 ## 2.1. Realizar teste de aceitação automatizado
 
