@@ -6,6 +6,7 @@
 21/11/2017 | 0.2      | Tópico de análise comparativa do processo | Harrison Pedro, Gustavo Lopes e Guilherme Sant'Ana
 21/11/2017 | 0.3      | Tópico de Problema | Harrison Pedro
 21/11/2017 | 0.4      | Tópico de Referências | Felipe Osório
+21/11/2017 | 0.5      | Tópico de Objetivos | Felipe Osório
 
 # Sumário
 
