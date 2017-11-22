@@ -5,11 +5,11 @@
 20/11/2017 | 0.1      | Adicionando cenários | Gabriel Clímaco e Harrison Pedro
 
 # 1. Introducao
-<p align="justify"> Esse documento abrange todos os cenarios criados pela equipe de desenvolvimento que serao utilizados como insumos para a realizacao da comparacao entre Testes Automatizados e Testes Orientados a Usuario.
+<p align="justify"> Esse documento abrange todos os cenários criados pela equipe de desenvolvimento que serão utilizados como insumos para a realização da comparação entre Testes Automatizados e Testes Orientados a Usuário.
 
-# 2. Cenarios
+# 2. Cenários
 
-## 2.1. Cenario 01: Cadastro de Usuario
+## 2.1. Cenário 01: Cadastro de Usuário
 
 ```rb
 Feature: User wants to create an account
@@ -28,7 +28,7 @@ Scenario: User successfully creates an account
 
 ```
 
-## 2.2. Cenario 02: Adicao de item ao carrinho
+## 2.2. Cenário 02: Adição de item ao carrinho
 
 ```rb
 Feature: User wants to add an item on cart
@@ -42,7 +42,7 @@ Scenario: User adds an italian food
 	Then I should see "Preço Total:"
 ```
 
-## 2.3. Cenario 03: Visualizar pedidos pendentes
+## 2.3. Cenario 03: Visualização de pedidos pendentes
 
 ```rb
 Feature: Admin wants to see pending requests
