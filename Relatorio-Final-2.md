@@ -94,9 +94,9 @@ Este plano está detalhado [aqui](https://github.com/fga-verival/2017-2Grupo4/wi
 * Adicionar produto ao carrinho
 * Administrador visualizar produtos pendentes
 
-<p align="justify">Esses casos de testes estão descritos no [plano de testes](https://github.com/fga-verival/2017-2Grupo4/wiki/Plano-de-testes)</p>.
+Esses casos de testes estão descritos no [plano de testes](https://github.com/fga-verival/2017-2Grupo4/wiki/Plano-de-testes).
 
-<p align="justify">Após a elaboração do plano de testes e execução das outras etapas foram gerados os [cenários automatizados](https://github.com/fga-verival/2017-2Grupo4/wiki/Cen%C3%A1rios-de-testes-automatizados) e [relatório de testes de usuário](https://github.com/fga-verival/2017-2Grupo4/wiki/Relat%C3%B3rio-de-Testes-de-aceita%C3%A7%C3%A3o-orientados-a-usu%C3%A1rio), abaixo está descrito o estudo comparativo para cada cenário.
+Após a elaboração do plano de testes e execução das outras etapas foram gerados os [cenários automatizados](https://github.com/fga-verival/2017-2Grupo4/wiki/Cen%C3%A1rios-de-testes-automatizados) e [relatório de testes de usuário](https://github.com/fga-verival/2017-2Grupo4/wiki/Relat%C3%B3rio-de-Testes-de-aceita%C3%A7%C3%A3o-orientados-a-usu%C3%A1rio), abaixo está descrito o estudo comparativo para cada cenário.
 
 ## 3.1. Resultados para cenário "Cadastrar uma conta"
 
