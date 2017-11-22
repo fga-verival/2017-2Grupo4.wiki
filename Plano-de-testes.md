@@ -1,10 +1,40 @@
-| Casos de teste | Entrada | Resultado esperado | Resultado obtido | Status |
-| :---: | :---: | :---: | :---: | :---: |
-| CT001_01 | Nome Válido | O nome do usuário é cadastrado com sucesso | Nome de usuário cadastrado com sucesso |  |
-| CT001_02 | Nome Inválido | O sistema notifica que o nome do usuário é inválido e solicita uma nova entrada de dados | Apareceu uma mensagem de nome inválido |  |
-| CT001_01 | Segundo nome Válido | O segundo nome do usuário é cadastrado com sucesso | Segundo nome cadastrado com  | |
-| CT001_02 |Segundo nome Inválido | O sistema notifica que o segundo nome do usuário é inválido e solicita uma nova entrada de dados | Apareceu uma mensagem de segundo nome inválido | |
-| CT001_01 | E-Mail Válido | O e-mail digitado é cadastrado com sucesso | E-mail do usuário cadastrado com sucesso |  |
-| CT001_02 | E-Mail Inválido | O sistema informa que o e-mail digitado é inválido e solicita uma nova entrada de dados | Apareceu uma mensagem de e-mail inválido |  |
-| CT001_01 | Senha Válida | A senha do usuário é cadastrada com sucesso | Senha do usuário cadastrada com sucesso |  |
-| CT001_02 | Senha Inválida | O sistema informa ao usuário que a senha digitada é inválida e solicita uma nova entrada de dados | Apareceu uma mensagem de senha inválido | |
+|<p> Plano de Testes |
+|-------|
+|**Nome do teste** |
+| Criar conta com sucesso |
+|**Pré Condição** |
+| Não há pré condições. |
+|**Foco de qualidade** |
+| Teste funcional |
+|**Nível** |
+| Aceitação |
+|**Técnica Utilizada** |
+| Caixa preta |
+|**Ambiente** |
+| Ambiente de execução de testes | 
+|**Descrição** |
+| <li>O usuário deverá clicar no botão "Entrar" </li> <li>O usuário deverá clicar no botão "Cadastrar"</li><li> O usuário deve ser redirecionado para uma página de cadastro </li><li> O usuário deverá preencher os campos de "Nome", "E-mail","Senha"e"Confirme sua senha"</li><li>O usuário deverá pressionar o botão "Criar conta"</li><li>O usuário deverá ser redirecionado para a página "Minha conta"</li>|
+|**Resultado** |
+| Sucesso |
+
+<br>
+<br>
+
+| Plano de Testes |
+|---|
+|**Nome do teste** | 
+|  Adicionar produto no carrinho com sucesso |
+|**Pré Condição** |
+| O usuário precisa ter uma conta e precisa estar logado no sistema. |
+|**Foco de qualidade** |
+| Teste funcional |
+|**Nível** |
+| Aceitação |
+|**Técnica Utilizada** |
+| Caixa preta |
+|**Ambiente** |
+| Ambiente de execução de testes | 
+|**Descrição** |
+|<li>O usuário está na página principal</li><li>O usuário deverá clicar no botão "Culinária"</li><li>O usuário deverá clicar no botão "Italiana"</li><li>O Usuário deverá clicar no botão "Adicionar ao carrinho"</li><li>O usuário deverá clicar no botão "Itens no carrinho"</li> <li> O usuário deverá receber a informação do preço total</li> |
+|**Resultado** |
+| Sucesso |
