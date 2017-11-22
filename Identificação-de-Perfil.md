@@ -29,6 +29,7 @@ Segue a análise dos questionários:
 
 <img src="https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo4/imgs/grafico4.png">
 
-<p align = "justify"> </p>
+<p align = "justify">Nesse gráfico é notado que nenhuma das pessoas que responderam o questionário <b>não</b>
+ indicaria nenhum site. Até mesmo as pessoas que nunca compraram responderam que <i>depende do site</i> para indicar. </p>
 
 
