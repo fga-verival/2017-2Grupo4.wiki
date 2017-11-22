@@ -21,6 +21,8 @@
 
 ## 1.1. Problema
 
+<p align = "justify">No desenvolvimento de um software em ambiente de Universidade e de graduação, os estudantes, em geral, trabalham mais orientados a funcionalidades e a entrega do produto à qualidade do software e completude do mesmo. Neste caso particular, em que o software que escolhemos foi desenvolvido em uma matéria que tem como requisito ter uma boa qualidade de código e uma arquitetura bem definida, muitas vezes esses projetos carecem de qualidade e foco no âmbito de interação do usuário com a aplicação. Tendo isso em vista, a problemática central é checar se testes de aceitação automatizados elaborados para o produto se diferem muito do comportamento humano que será avaliado através de testes de aceitação orientados a usuário (User Acceptance Test), a fim de verificar confiabilidade dos mesmos.
+
 ## 1.2. Objetivos
 
 # 2. Processo
