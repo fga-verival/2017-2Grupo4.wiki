@@ -6,3 +6,14 @@
 
 Segue a análise dos questionários:
 
+<img src="https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo4/imgs/grafico1.png">
+
+<img src="https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo4/imgs/grafico2.png">
+
+<img src="https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo4/imgs/grafico3.png">
+
+<img src="https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo4/imgs/grafico4.png">
+
+
+
+
