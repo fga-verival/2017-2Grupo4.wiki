@@ -27,6 +27,8 @@
 
 ## 1.2. Objetivos
 
+<p align = "justify"> O objetivo desse relatório é comparar os testes de aceitação automatizados e testes de aceitação orientados a usuário seguindo o processo que irá ser detalhado mais à frente. Esse documento também irá ter registrado os resultados obtidos após essa comparação de modo que facilite a visualização dos dados. <p>
+
 # 2. Processo
 
 ![Processo](https://i.imgur.com/X7g2nNw.png)
