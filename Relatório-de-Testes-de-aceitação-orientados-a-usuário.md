@@ -36,6 +36,8 @@ Resultados:
 
 Feedback: 
 
+-----------------------------
+
 #### Usuário 2
 
 Objetivos:
@@ -58,7 +60,7 @@ Feedback:
 * Botão 'Back' situado ao fim da página de listagem de produtos escrito em língua diferente da padrão encontrada no resto da aplicação;
 * Contagem dos itens no carrinho não atualiza a cada nova alocação, é preciso atualizar a página para o número, logo quando eu adiciono um novo produto ao carrinho eu não tenho nenhum tipo de feedback se o mesmo foi alocado.
 
-
+------------
 
 #### Usuário 3
 
@@ -67,7 +69,7 @@ Objetivos:
 - [ ] Logar como admin
 - [ ] Verificar pedidos pendentes
 
-<p align = "justify">O usuário é bem adaptado com sistemas de compra online, e é da área de computação. Não teve problemas ao navegar pelo site. Conseguiu cumprir os objetivos de fazer o cadastro, e adicionou algumas massas no carrinho e adicionou seu endereço. Além disso, acessou o sobre e editou informações do seu perfil, se mostrando super a vontade com o sistema. </p>
+<p align = "justify">O usuário conseguiu rapidamente <i>logar</i> como admin e acessar sua conta. Entretanto por conta da disposição da barra de navegação e das palavras, demorou tempo para que ele conseguisse ver os pedidos. Chegou a clicar em algumas páginas antes, como <i>itens no carrinho</i> e <i>culinária</i> para verificar se existia a opção nesses itens. Depois de um razoável tempo o usuário clicou na opção <b>admin</b> e localizou a opção que procurava "<b>15 pedidos pendentes</b>".</p>
 
 Resultados:
 
@@ -76,8 +78,7 @@ Resultados:
 
 Feedback:
 
-* Não sabe onde os ta pedidos pendentes
-* Foi pro carrinho
+* Não tá claro que a opção "admin" possui os <i>pedidos pendentes</i>;
 
 
 ## Usuários que nunca compraram na internet
