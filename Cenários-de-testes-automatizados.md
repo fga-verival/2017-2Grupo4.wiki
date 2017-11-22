@@ -1,3 +1,9 @@
+**Histórico de Revisão**
+
+**Data** | **Versão** | **Descrição** | **Autor(es)**
+---------|------------|---------------|---------------
+20/11/2017 | 0.1      | Adicionando cenários | Gabriel Clímaco e Harrison Pedro
+
 ```rb
 Feature: User wants to create an account
 
