@@ -1,5 +1,5 @@
 |<p> Plano de Testes |
-|-------|
+|-----|
 |**Nome do teste** |
 | Criar conta com sucesso |
 |**Pré Condição** |
@@ -21,7 +21,7 @@
 <br>
 
 | Plano de Testes |
-|---|
+|-----|
 |**Nome do teste** | 
 |  Adicionar produto no carrinho com sucesso |
 |**Pré Condição** |
@@ -35,6 +35,6 @@
 |**Ambiente** |
 | Ambiente de execução de testes | 
 |**Descrição** |
-|<li>O usuário está na página principal</li><li>O usuário deverá clicar no botão "Culinária"</li><li>O usuário deverá clicar no botão "Italiana"</li><li>O Usuário deverá clicar no botão "Adicionar ao carrinho"</li><li>O usuário deverá clicar no botão "Itens no carrinho"</li> <li> O usuário deverá receber a informação do preço total</li> |
+|<li>O usuário está na página principal</li><li>O usuário deverá clicar no botão "Culinária"</li><li>O usuário deverá clicar no botão "Italiana"</li><li>O Usuário deverá clicar no botão "Adicionar ao carrinho" </li><li>O usuário deverá clicar no botão "Itens no carrinho"</li> <li> O usuário deverá receber a informação do preço total</li> |
 |**Resultado** |
 | Sucesso |
