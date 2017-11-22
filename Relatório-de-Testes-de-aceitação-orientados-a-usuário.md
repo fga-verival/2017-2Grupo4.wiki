@@ -84,3 +84,17 @@ Feedback:
 ## Usuários que nunca compraram na internet
 
 #### Usuário 1
+
+Objetivos:
+
+- [ ] Fazer cadastro
+- [ ] Colocar massas no carrinho
+
+<p align = "justify">Foi notado a falta de confiança no usuário por nunca ter realizado uma compra online anteriormente. Entretanto com um tempo um pouco maior do que os outros usuário, conseguiu realizar o cadastro e escolher as massas para colocar no carrinho. </p>
+
+Resultados:
+
+- [x] Fazer cadastro
+- [x] Colocar massas no carrinho
+
+Feedback:
