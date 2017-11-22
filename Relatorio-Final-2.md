@@ -74,12 +74,8 @@ Este plano está detalhado [aqui](https://github.com/fga-verival/2017-2Grupo4/wi
 
 
 ## 2.4. Realizar análisse comparativa dos testes
-
-### 2.4.1 Falar um pouco dos resultados de 2.1
-
-### 2.4.2 Falar um pouco dos resultados de 2.2
-
-### 2.4.3 Comparação dos resultados, possíveis justificativas, etc
+<p align = "justify">  Essa etapa consiste na análise dos resultados obtidos através da realização dos testes automatizados e testes orientado ao usuário.</p>
+<p align = "justify">    A partir dos relatórios dos cenários executados dos testes automatizados, e dos passos realizados pelos testes orientados ao usuário, será confeccionado um outro relatório de cunho comparativo, onde a equipe será responsável por identificar as discrepâncias e registrar de forma que seja possível analisar e apontar tais diferenças e suas possíveis justificativas de ocorrência. </p>
 
 # 3. Resultados
 
