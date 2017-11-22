@@ -24,7 +24,7 @@
 
 # 2. Processo
 
-![Processo](https://i.imgur.com/AYeile9.png)
+![Processo](https://i.imgur.com/X7g2nNw.png)
  
 <p align = "justify"> O processo acima descreve como o processo foi realizado de forma que são detalhadas suas atividades e micro-processos, e os respectivos artefatos de saída. Os próximos tópicos têm o objetivo de detalhar cada etapa do mesmo. </p>
 
@@ -36,7 +36,7 @@ Este plano está detalhado [aqui](https://github.com/fga-verival/2017-2Grupo4/wi
 
 ## 2.2. Realizar teste de aceitação automatizado
 
-![Processo1](https://i.imgur.com/X7g2nNw.png)
+![Processo1](https://i.imgur.com/XhFIaaU.png)
 
 ### 2.2.1. Escolher ferramenta
 
