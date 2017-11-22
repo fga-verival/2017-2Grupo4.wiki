@@ -24,14 +24,14 @@
 
 Objetivos:
 
-- [ ] Fazer cadastrar
+- [ ] Fazer cadastro
 - [ ] Colocar massas no carrinho
 
 <p align = "justify">O usuário é bem adaptado com sistemas de compra online, e é da área de computação. Não teve problemas ao navegar pelo site. Conseguiu cumprir os objetivos de fazer o cadastro, e adicionou algumas massas no carrinho e adicionou seu endereço. Além disso, acessou o sobre e editou informações do seu perfil, se mostrando super a vontade com o sistema. </p>
 
 Resultados:
 
-- [x] Fazer cadastrar
+- [x] Fazer cadastro
 - [x] Colocar massas no carrinho
 
 Feedback: 
@@ -40,14 +40,14 @@ Feedback:
 
 Objetivos:
 
-- [ ] Fazer cadastrar
+- [ ] Fazer cadastro
 - [ ] Colocar massas no carrinho
 
-<p align = "justify">O usuário é bem adaptado com sistemas de compra online, e é da área de computação. Não teve problemas ao navegar pelo site. Conseguiu cumprir os objetivos de fazer o cadastro, e adicionou algumas massas no carrinho e adicionou seu endereço. Além disso, acessou o sobre e editou informações do seu perfil, se mostrando super a vontade com o sistema. </p>
+<p align = "justify">O usuário já é adaptado a compras online, demorou um pouco a se adaptar ao site por sentir desconforto nas cores e com alguns botões. Não demorou muito para conseguir fazer o cadastro. Seguido do segundo objetivo, que demorou apenas para o usuário perceber que os produtos estavam indo para o carrinho, mas não estava atualizando no mesmo instante. Entretanto conseguiu finalizar e verificar os produtos no carrinho sem muita dificuldade. </p>
 
 Resultados:
 
-- [x] Fazer cadastrar
+- [x] Fazer cadastro
 - [x] Colocar massas no carrinho
 
 Feedback:
