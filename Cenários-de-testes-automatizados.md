@@ -4,6 +4,13 @@
 ---------|------------|---------------|---------------
 20/11/2017 | 0.1      | Adicionando cenários | Gabriel Clímaco e Harrison Pedro
 
+# 1. Introducao
+<p align="justify"> Esse documento abrange todos os cenarios criados pela equipe de desenvolvimento que serao utilizados como insumos para a realizacao da comparacao entre Testes Automatizados e Testes Orientados a Usuario.
+
+# 2. Cenarios
+
+## 2.1. Cenario 01: Cadastro de Usuario
+
 ```rb
 Feature: User wants to create an account
 
@@ -19,7 +26,11 @@ Scenario: User successfully creates an account
 	When I press "Criar Conta"
 	Then I should see "Minha Conta"
 
+```
 
+## 2.2. Cenario 02: Adicao de item ao carrinho
+
+```rb
 Feature: User wants to add an item on cart
 
 Scenario: User adds an italian food
@@ -29,4 +40,23 @@ Scenario: User adds an italian food
 	And I press "Adicionar ao carrinho"
 	And I press "Itens no carrinho"
 	Then I should see "Preço Total:"
+```
+
+## 2.3. Cenario 03: Visualizar pedidos pendentes
+
+```rb
+Feature: Admin wants to see pending requests
+
+Scenario: Admin checks pending requests
+	Given I am on the root page
+	And I press Entrar
+	And I press Log in link
+	And I will be redirect to Log in page
+	And I fill in E-mail admin@admin.com
+	And I fill in Senha 123456
+	And I press Entrar
+	Then I should see “Minha Conta”
+	When I press admin
+	And I press “Pedidos Pendentes” link
+	Then I should see “Atualizar”
 ```
