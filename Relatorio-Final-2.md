@@ -62,7 +62,7 @@ Este plano está detalhado [aqui](https://github.com/fga-verival/2017-2Grupo4/wi
 
 ## 2.3. Realizar teste de aceitação orientado a usuário
 
-![Processo2](https://i.imgur.com/QlTjsGU.png)
+![Processo2](https://i.imgur.com/EzKYx5w.png)
 
 ### 2.3.1. Definir perfil do usuário
 
