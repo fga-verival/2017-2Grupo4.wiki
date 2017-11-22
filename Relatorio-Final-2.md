@@ -87,6 +87,28 @@ Este plano está detalhado [aqui](https://github.com/fga-verival/2017-2Grupo4/wi
 
 # 3. Resultados
 
+Foram elaborados três propostas de cenários para execução dos testes de aceitação de ambas formas, onde envolviam funcionalidades simples de um software de vendas, estes foram:
+
+* Criar uma conta
+* Adicionar produto ao carrinho
+* Administrador visualizar produtos pendentes
+
+Esses casos de testes estão descritos no [plano de testes](https://github.com/fga-verival/2017-2Grupo4/wiki/Plano-de-testes).
+
+Após a elaboração do plano de testes e execução das outras etapas foram gerados os [cenários automatizados](https://github.com/fga-verival/2017-2Grupo4/wiki/Cen%C3%A1rios-de-testes-automatizados) e [relatório de testes de usuário](https://github.com/fga-verival/2017-2Grupo4/wiki/Relat%C3%B3rio-de-Testes-de-aceita%C3%A7%C3%A3o-orientados-a-usu%C3%A1rio), abaixo está descrito o estudo comparativo para cada cenário.
+
+## 3.1. Resultados para cenário "Cadastrar uma conta"
+
+Por se tratar de um passo comum nas aplicações atuais e devido ao software apresentar de forma clara e objetiva os campos a serem preenchidos, esse teste dentre os usuários testados foi o que mais coincidiu com o cenário elaborado para o teste automatizado.
+
+## 3.2. Resultados para cenário "Adicionar um produto ao carrinho"
+
+Durante a execução do teste com o usuário notou-se a falta de feedback relacionado à adição de novos produtos ao carrinho, pois só é demonstrado que novos produtos foram adicionados após atualizar a página, de forma que os usuários ficavam sem entender o que estava acontecendo com o software.
+
+## 3.3. Resultados para cenário "Administrador verificar pedidos pendentes"
+
+Esse cenário apresentou grandes dificuldades em relação ao teste de aceitação orientado ao usuário, pois os usuários que foram testados não conseguiram identificar onde os itens necessários para cumprir o objetivo estavam posicionados na tela, o que fez com que os mesmos não realizassem o caminho ideal ou demorassem para encontrar o mesmo.
+
 # 4. Conclusão
 
 # 5. Referências Bibliográficas
