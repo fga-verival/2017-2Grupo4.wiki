@@ -4,7 +4,12 @@
 ---------|------------|---------------|---------------
 20/11/2017 | 0.1      | Adicionando cenários | Gabriel Clímaco e Harrison Pedro
 
-# 1. Introducao
+# Sumário
+
+1. [Introdução](https://github.com/fga-verival/2017-2Grupo4/wiki/Cen%C3%A1rios-de-testes-automatizados#1-introdu%C3%A7%C3%A3o)
+2. [Cenários](https://github.com/fga-verival/2017-2Grupo4/wiki/Cen%C3%A1rios-de-testes-automatizados/#2-cen%C3%A1rios)
+
+# 1. Introdução
 <p align="justify"> Esse documento abrange todos os cenários criados pela equipe de desenvolvimento que serão utilizados como insumos para a realização da comparação entre Testes Automatizados e Testes Orientados a Usuário.
 
 # 2. Cenários
