@@ -86,3 +86,13 @@ Este plano está detalhado [aqui](https://github.com/fga-verival/2017-2Grupo4/wi
 # 4. Conclusão
 
 # 5. Referências Bibliográficas
+
+* <p align = "justify"> BERNARDO, P. C., KON, F. A importância dos Testes Automatizados. 2008. Engenharia de Software Magazine.
+
+* <p align = "justify"> HUMBLE, J., FARLEY, D. Continuous Delivery - Reliable Software Releases through Build, Test and Deployment Automation. Pearson Education, 2011.
+
+* <p align = "justify"> PRESSMAN, R. S. Engenharia de Software. São Paulo: Makron Books, 1995. 
+
+* <p align = "justify"> SOMMERVILLE, I. Engenharia de Software. 2003. 
+
+* [Conceito: Teste de aceitação](http://www.funpar.ufpr.br:8080/rup/process/workflow/test/co_accte.htm), Acessado dia 15 de Outubro de 2016
