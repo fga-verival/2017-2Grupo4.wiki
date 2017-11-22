@@ -1,0 +1,8 @@
+<p align = "justify"> Foi proposto no processo a etapa de <i>realização de testes de aceitação orientado ao usuário<i>, que consiste na identificação do perfil proposto para o trabalho. Primeiro foi realizado um questionário breve e objetivo para identificar se existe tal perfil entres os entrevistados, e depois realizar o teste presencialmente com algumas das pessoas responderam o questionário.
+
+### Análise 
+
+<p align = "justify">A amostra da pesquisa foi de <b>25 pessoas</b>. Não foi insistido em uma amostra maior já que o objetivo era a realização dos testes presenciais.
+
+Segue a análise dos questionários:
+
