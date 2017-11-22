@@ -4,7 +4,11 @@
 ---------|------------|---------------|---------------
 21/11/2017 | 0.1      | Criação do documento | Naiara Andrade
 
-<p align = "justify"> Foi proposto no processo a etapa de <i>realização de testes de aceitação orientado ao usuário</i>, que consiste na identificação do perfil proposto para o trabalho. Primeiro foi realizado um questionário breve e objetivo para identificar se existe tal perfil entres os entrevistados, e depois realizar o teste presencialmente com algumas das pessoas responderam o questionário.
+<p align = "justify"> Foi proposto no processo a etapa de <i>realização de testes de aceitação orientado ao usuário</i>, que consiste na identificação do perfil proposto para o trabalho. Primeiro foi realizado um questionário breve e objetivo para identificar se existe tal perfil entres os entrevistados, e depois realizar o teste presencialmente com algumas das pessoas responderam o questionário. </p>
+
+<p align = "justify">Como um resumo geral e de forma visual foi feito um infográfico a partir do questionário aplicado. Segue o infográfico e a análise do mesmo. </p>
+
+<img src="https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo4/imgs/info.png">
 
 ### Análise 
 
