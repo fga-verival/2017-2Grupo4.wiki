@@ -101,12 +101,15 @@ Após a elaboração do plano de testes e execução das outras etapas foram ger
 
 | Automatizado        | Orientado a usuário           |
 | ------------- | ------------- |
-| <ul><li>User adds an italian food</li><li>Given I am on the root page</li><li>When I press "Culinária"</li><li>And I press "Italiana"</li><li>And I press "Adicionar ao carrinho"</li><li>And I press "Itens no carrinho"</li><li>Then I should see "Preço Total:"</li></ul>| <ul><li>Usuário clicou em “Culinária”</li><li>Usuário clicou em “Italiana”</li><li>Usuário adicionou um produto ao carrinho</li><li>Usuário clicou de novo em “Adicionar ao carrinho”</li><li>Usuário percebeu que nada acontecia e clicou em “Itens no Carrinho”</li><li>Usuário viu os itens no carrinho</li><li>Usuário viu o preço total da compra</li></ul> |
-
+| <ul><li>User successfully creates an account</li><li>Given I am on the root page</li><li>When I press "Entrar"</li><li>And I press "Cadastrar"</li><li>And I will be redirect to Cadastro page</li><li>And I fill in Nome with teste</li><li>And I fill in E-mail with teste@teste.com</li><li>And I fill in Senha with testeteste</li><li>And I fill in "Confirme sua senha" with testeteste</li><li>When I press "Criar Conta"</li><li>Then I should see "Minha Conta"</li></ul>| <ul><li>Usuário clicou em entrar</li><li>Usuário clicou em cadastrar</li><li>Usuário preencheu seus dados</li><li>Usuário confirmou cadastro</li></ul> |
 
 Por se tratar de um passo comum nas aplicações atuais e devido ao software apresentar de forma clara e objetiva os campos a serem preenchidos, esse teste dentre os usuários testados foi o que mais coincidiu com o cenário elaborado para o teste automatizado.
 
 ## 3.2. Resultados para cenário "Adicionar um produto ao carrinho"
+
+| Automatizado        | Orientado a usuário           |
+| ------------- | ------------- |
+| <ul><li>User adds an italian food</li><li>Given I am on the root page</li><li>When I press "Culinária"</li><li>And I press "Italiana"</li><li>And I press "Adicionar ao carrinho"</li><li>And I press "Itens no carrinho"</li><li>Then I should see "Preço Total:"</li></ul>| <ul><li>Usuário clicou em “Culinária”</li><li>Usuário clicou em “Italiana”</li><li>Usuário adicionou um produto ao carrinho</li><li>Usuário clicou de novo em “Adicionar ao carrinho”</li><li>Usuário percebeu que nada acontecia e clicou em “Itens no Carrinho”</li><li>Usuário viu os itens no carrinho</li><li>Usuário viu o preço total da compra</li></ul> |
 
 Durante a execução do teste com o usuário notou-se a falta de feedback relacionado à adição de novos produtos ao carrinho, pois só é demonstrado que novos produtos foram adicionados após atualizar a página, de forma que os usuários ficavam sem entender o que estava acontecendo com o software.
 
