@@ -1,1 +1,32 @@
-<p align = "justify">Após a identificação do perfil de usuários, foram realizados os testes de aceitação seguindo o <a href="https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#23-realizar-teste-de-aceita%C3%A7%C3%A3o-orientado-a-usu%C3%A1rio">processo proposto</a>.
+**Histórico de Revisão**
+
+**Data** | **Versão** | **Descrição** | **Autor(es)**
+---------|------------|---------------|---------------
+21/11/2017 | 0.1      | Criação do documento | Naiara Andrade
+
+## Definição de perfil de usuário 
+
+<p align = "justify">Após a <a href="https://github.com/fga-verival/2017-2Grupo4/wiki/Identifica%C3%A7%C3%A3o-de-Perfil">identificação do perfil de usuários</a>, foram realizados os testes de aceitação seguindo o <a href="https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#23-realizar-teste-de-aceita%C3%A7%C3%A3o-orientado-a-usu%C3%A1rio">processo proposto</a>. 
+
+## Preparação de ambiente
+
+<p align = "justify">Para a preparação do ambiente, por motivos de falta de horário comum entre os membros do grupo, não pode ser realizado em um só local com todos os membros. Então tal atividade foi adaptada, para que alguns membros fizessem e registrassem e acompanhassem os usuários de maneira clara e compartilhasse com o restante do time para análise.</p>
+
+## Recrutamento de usuário 
+
+<p align = "justify">Depois da adaptação do ambiente o time recrutou algumas das pessoas que responderam o questionário. A maioria das pessoas que já realizaram compra e uma pessoa que nunca tinha realizado realizado compra online.</p>
+
+## Realização de testes
+
+
+Difícil ver o nome dos botões da barra superior por conta da falta de contraste entre a cor da fonte e o background da barra. Fonte do botão editar perfil está da mesma cor do background logo não tem como ver, e do excluir conta da quase da mesma cor o que gera o mesmo problema do botão citado anteriormente. Opção 'Culinária' situada na barra superior não deixa claro que se trata de produtos que podem ser adquiridos. Botão 'Back' situado ao fim da página de listagem de produtos escrito em língua diferente da padrão encontrada no resto da aplicação. Contagem dos itens no carrinho não atualiza a cada nova alocação, é preciso atualizar a página para o número, logo quando eu adiciono um novo produto ao carrinho eu não tenho nenhum tipo de feedback se o mesmo foi alocado.
+
+
+
+O usuário era bem adaptado com sistemas de compra online e não teve problemas ao navegar pelo site,  fez seu cadastro, adicionou alguns pratos no carrinho, adicionou o endereço, enfim, o usuário se mostrou bem tranquilo para efetuar uma compra. Além disso, acessou o sobre e editou informações do seu perfil, se mostrando super a vontade com o sistema.
+
+
+-- nao sabe onde os ta pedidos pendentes
+ --
+ foi pro carrinho
+ -- 17 pedidos pendentes
