@@ -7,6 +7,7 @@
 21/11/2017 | 0.3      | Tópico de Problema | Harrison Pedro
 21/11/2017 | 0.4      | Tópico de Referências | Felipe Osório
 21/11/2017 | 0.5      | Tópico de Objetivos | Felipe Osório
+21/11/2017 | 0.6      | Adição de tabelas nos resultados | Felipe Osório
 
 # Sumário
 
@@ -87,15 +88,15 @@ Este plano está detalhado [aqui](https://github.com/fga-verival/2017-2Grupo4/wi
 
 # 3. Resultados
 
-Foram elaborados três propostas de cenários para execução dos testes de aceitação de ambas formas, onde envolviam funcionalidades simples de um software de vendas, estes foram:
+<p align="justify">Foram elaborados três propostas de cenários para execução dos testes de aceitação de ambas formas, onde envolviam funcionalidades simples de um software de vendas, estes foram:
 
 * Criar uma conta
 * Adicionar produto ao carrinho
 * Administrador visualizar produtos pendentes
 
-Esses casos de testes estão descritos no [plano de testes](https://github.com/fga-verival/2017-2Grupo4/wiki/Plano-de-testes).
+<p align="justify">Esses casos de testes estão descritos no [plano de testes](https://github.com/fga-verival/2017-2Grupo4/wiki/Plano-de-testes)</p>.
 
-Após a elaboração do plano de testes e execução das outras etapas foram gerados os [cenários automatizados](https://github.com/fga-verival/2017-2Grupo4/wiki/Cen%C3%A1rios-de-testes-automatizados) e [relatório de testes de usuário](https://github.com/fga-verival/2017-2Grupo4/wiki/Relat%C3%B3rio-de-Testes-de-aceita%C3%A7%C3%A3o-orientados-a-usu%C3%A1rio), abaixo está descrito o estudo comparativo para cada cenário.
+<p align="justify">Após a elaboração do plano de testes e execução das outras etapas foram gerados os [cenários automatizados](https://github.com/fga-verival/2017-2Grupo4/wiki/Cen%C3%A1rios-de-testes-automatizados) e [relatório de testes de usuário](https://github.com/fga-verival/2017-2Grupo4/wiki/Relat%C3%B3rio-de-Testes-de-aceita%C3%A7%C3%A3o-orientados-a-usu%C3%A1rio), abaixo está descrito o estudo comparativo para cada cenário.
 
 ## 3.1. Resultados para cenário "Cadastrar uma conta"
 
@@ -103,7 +104,7 @@ Após a elaboração do plano de testes e execução das outras etapas foram ger
 | ------------- | ------------- |
 | <ul><li>Given I am on the root page</li><li>When I press "Entrar"</li><li>And I press "Cadastrar"</li><li>And I will be redirect to Cadastro page</li><li>And I fill in Nome with teste</li><li>And I fill in E-mail with teste@teste.com</li><li>And I fill in Senha with testeteste</li><li>And I fill in "Confirme sua senha" with testeteste</li><li>When I press "Criar Conta"</li><li>Then I should see "Minha Conta"</li></ul>| <ul><li>Usuário clicou em entrar</li><li>Usuário clicou em cadastrar</li><li>Usuário preencheu seus dados</li><li>Usuário confirmou cadastro</li></ul> |
 
-Por se tratar de um passo comum nas aplicações atuais e devido ao software apresentar de forma clara e objetiva os campos a serem preenchidos, esse teste dentre os usuários testados foi o que mais coincidiu com o cenário elaborado para o teste automatizado.
+<p align="justify">Por se tratar de um passo comum nas aplicações atuais e devido ao software apresentar de forma clara e objetiva os campos a serem preenchidos, esse teste dentre os usuários testados foi o que mais coincidiu com o cenário elaborado para o teste automatizado.
 
 ## 3.2. Resultados para cenário "Adicionar um produto ao carrinho"
 
@@ -111,15 +112,15 @@ Por se tratar de um passo comum nas aplicações atuais e devido ao software apr
 | ------------- | ------------- |
 | <ul><li>Given I am on the root page</li><li>When I press "Culinária"</li><li>And I press "Italiana"</li><li>And I press "Adicionar ao carrinho"</li><li>And I press "Itens no carrinho"</li><li>Then I should see "Preço Total:"</li></ul>| <ul><li>Usuário clicou em “Culinária”</li><li>Usuário clicou em “Italiana”</li><li>Usuário adicionou um produto ao carrinho</li><li>Usuário clicou de novo em “Adicionar ao carrinho”</li><li>Usuário percebeu que nada acontecia e clicou em “Itens no Carrinho”</li><li>Usuário viu os itens no carrinho</li><li>Usuário viu o preço total da compra</li></ul> |
 
-Durante a execução do teste com o usuário notou-se a falta de feedback relacionado à adição de novos produtos ao carrinho, pois só é demonstrado que novos produtos foram adicionados após atualizar a página, de forma que os usuários ficavam sem entender o que estava acontecendo com o software.
+<p align="justify">Durante a execução do teste com o usuário notou-se a falta de feedback relacionado à adição de novos produtos ao carrinho, pois só é demonstrado que novos produtos foram adicionados após atualizar a página, de forma que os usuários ficavam sem entender o que estava acontecendo com o software.
 
 ## 3.3. Resultados para cenário "Administrador verificar pedidos pendentes"
 
 | Automatizado        | Orientado a usuário           |
 | ------------- | ------------- |
-| <ul><li>Given I am on the root page</li><li>And I press Entrar</li><li>And I press Log in link</li><li>And I will be redirect to Log in page</li><li>And I fill in E-mail admin@admin.com</li><li>And I fill in Senha 123456</li><li>And I press Entrar</li><li>Then I should see “Minha Conta”</li><li>When I press admin</li><li>And I press “Pedidos Pendentes” link</li><li>Then I should see “Atualizar”</li></ul>| <ul><li>Eu clico em entrar</li><li>Eu clico em login</li><li>Digito meus dados e entro</li><li>Eu clico em carrinho, mas não acho o que eu quero</li><li>Eu clico em culinária mas não vejo o que eu quero</li><li>Eu clico em admin e vejo produtos pendentes</li><li>Então eu clico em produtos pendentes</li></ul> |
+| <ul><li>Given I am on the root page</li><li>And I press Entrar</li><li>And I press Log in link</li><li>And I will be redirect to Log in page</li><li>And I fill in E-mail admin@admin.com</li><li>And I fill in Senha 123456</li><li>And I press Entrar</li><li>Then I should see “Minha Conta”</li><li>When I press admin</li><li>And I press “Pedidos Pendentes” link</li><li>Then I should see “Atualizar”</li></ul>| <ul><li>Usuário clica em entrar</li><li>Usuário clica em login</li><li>Usuário digita seus dados e entro</li><li>Usuário clica em carrinho, mas não acha o que ele quer</li><li>Usuário clica em culinária mas não vê o que ele quer</li><li>Usuário clica em admin e vê produtos pendentes</li><li>Usuário então clica em produtos pendentes</li></ul> |
 
-Esse cenário apresentou grandes dificuldades em relação ao teste de aceitação orientado ao usuário, pois os usuários que foram testados não conseguiram identificar onde os itens necessários para cumprir o objetivo estavam posicionados na tela, o que fez com que os mesmos não realizassem o caminho ideal ou demorassem para encontrar o mesmo.
+<p align="justify"> Esse cenário apresentou grandes dificuldades em relação ao teste de aceitação orientado ao usuário, pois os usuários que foram testados não conseguiram identificar onde os itens necessários para cumprir o objetivo estavam posicionados na tela, o que fez com que os mesmos não realizassem o caminho ideal ou demorassem para encontrar o mesmo.
 
 # 4. Conclusão
 
