@@ -33,7 +33,7 @@
 
 # 2. Processo
 
-![Processo](https://i.imgur.com/X7g2nNw.png)
+![Processo](https://github.com/SiGI-Op/imagens/blob/master/Processo.png)
  
 <p align = "justify"> O processo acima descreve como o processo foi realizado de forma que são detalhadas suas atividades e micro-processos, e os respectivos artefatos de saída. Os próximos tópicos têm o objetivo de detalhar cada etapa do mesmo. </p>
 
