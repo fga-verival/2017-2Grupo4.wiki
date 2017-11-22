@@ -8,6 +8,8 @@ Segue a análise dos questionários:
 
 <img src="https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo4/imgs/grafico1.png">
 
+<p align = "justify">Como o questionário foi enviado por membros do grupo e a amostra foi pequena, isso provavelmente restringiu o público. Além de ter afetado, no quesito de faixa de idade e de estar mais ambientado com os cenários propostos.
+
 <img src="https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo4/imgs/grafico2.png">
 
 <img src="https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo4/imgs/grafico3.png">
