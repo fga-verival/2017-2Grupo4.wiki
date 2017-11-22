@@ -1,0 +1,1 @@
+<p align = "justify">Após a identificação do perfil de usuários, foram realizados os testes de aceitação seguindo o <a href="https://github.com/fga-verival/2017-2Grupo4/wiki/Relatorio-Final-2#23-realizar-teste-de-aceita%C3%A7%C3%A3o-orientado-a-usu%C3%A1rio">processo proposto</a>.
