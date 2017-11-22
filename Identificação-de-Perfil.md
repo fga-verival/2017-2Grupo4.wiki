@@ -14,14 +14,21 @@ Segue a análise dos questionários:
 
 <img src="https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo4/imgs/grafico1.png">
 
-<p align = "justify">Como o questionário foi enviado por membros do grupo e a amostra foi pequena, isso provavelmente restringiu o público. Além de ter afetado, no quesito de faixa de idade e de estar mais ambientado com os cenários propostos.
+
+<p align = "justify">Como o questionário foi enviado por membros do grupo e a amostra foi pequena, isso provavelmente restringiu o público. Além de ter afetado, no quesito de faixa de idade e de estar mais ambientado com os cenários propostos. Dessa amostra 23 pessoas que já compraram na internet. </p>
+
 
 <img src="https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo4/imgs/grafico2.png">
 
+<p align = "justify">As duas pessoas que nunca compraram na internet justificaram por conta do medo de comprar e o produto não chegar e por ter a preferência de comprar o produto presencialmente.</p>
+
+
 <img src="https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo4/imgs/grafico3.png">
+
+<p align = "justify">Não pode ser inferido muito sobre a frequência de compra dos usuários, já que ficaram bem divididos as respostas. A escala varia entre 1 que significa <i>nunca</i> e 5 que significa <"só compro pela internet praticamente</i>. A opção 3, intermediária foi a que teve a maior votação com 7 votos.</p>
 
 <img src="https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo4/imgs/grafico4.png">
 
-
+<p align = "justify"> </p>
 
 
