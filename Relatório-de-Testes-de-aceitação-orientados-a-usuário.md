@@ -18,15 +18,40 @@
 
 ## Realização de testes
 
+## Usuários que já compraram na internet
+
+#### Usuário 1
+
+Objetivos:
+
+- [ ] Fazer cadastrar
+- [ ] Colocar massas no carrinho
+
+<p align = "justify">O usuário é bem adaptado com sistemas de compra online, e é da área de computação. Não teve problemas ao navegar pelo site. Conseguiu cumprir os objetivos de fazer o cadastro, e adicionou algumas massas no carrinho e adicionou seu endereço. Além disso, acessou o sobre e editou informações do seu perfil, se mostrando super a vontade com o sistema. </p>
+
+Resultados:
+
+- [x] Fazer cadastrar
+- [x] Colocar massas no carrinho
+
+Feedback: 
+
+ 
+
 
 Difícil ver o nome dos botões da barra superior por conta da falta de contraste entre a cor da fonte e o background da barra. Fonte do botão editar perfil está da mesma cor do background logo não tem como ver, e do excluir conta da quase da mesma cor o que gera o mesmo problema do botão citado anteriormente. Opção 'Culinária' situada na barra superior não deixa claro que se trata de produtos que podem ser adquiridos. Botão 'Back' situado ao fim da página de listagem de produtos escrito em língua diferente da padrão encontrada no resto da aplicação. Contagem dos itens no carrinho não atualiza a cada nova alocação, é preciso atualizar a página para o número, logo quando eu adiciono um novo produto ao carrinho eu não tenho nenhum tipo de feedback se o mesmo foi alocado.
 
 
 
-O usuário era bem adaptado com sistemas de compra online e não teve problemas ao navegar pelo site,  fez seu cadastro, adicionou alguns pratos no carrinho, adicionou o endereço, enfim, o usuário se mostrou bem tranquilo para efetuar uma compra. Além disso, acessou o sobre e editou informações do seu perfil, se mostrando super a vontade com o sistema.
+
 
 
 -- nao sabe onde os ta pedidos pendentes
  --
  foi pro carrinho
  -- 17 pedidos pendentes
+
+
+## Usuários que nunca compraram na internet
+
+#### Usuário 1
