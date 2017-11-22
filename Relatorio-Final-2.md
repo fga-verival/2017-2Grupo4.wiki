@@ -124,6 +124,21 @@ Após a elaboração do plano de testes e execução das outras etapas foram ger
 
 # 4. Conclusão
 
+<p align="justify"> Após a realização de todo o processo, foi possível responder as questões de pesquisas levantadas no relatório 1, essas respostas estão descritas abaixo. </p>
+
+* __Testes de aceitação orientadas a usuário apontam um número similar de falhas e defeitos em comparação com o número de falhas e defeitos apontados pelos testes de aceitação__? 
+
+<p align="justify"> Não. Foi possível observar após a comparação de ambos os testes que os testes automatizados, em sua maioria, não foram capazes de prever os erros encontrados pelos usuários. </p>
+
+* __Utilizar apenas uma das técnicas de teste(aceitação automatizada ou orientada a usuário) é suficiente para garantir a qualidade do software__? 
+
+<p align="justify"> Não. Como dito anteriormente, em vários casos os testes de aceitação guiados pelo usuário foram capazes de apontar erros, que por sua vez apontaram melhorias para os testes automatizados. Tendo isso em mãos, é possível ver que a utilização de ambas as técnicas contribuem para uma validação mais completa do software.</p>
+
+* __Qual das duas técnicas de teste tem um impacto maior sobre a qualidade final do produto de software__? 
+
+<p align="justify"> De acordo com os dados mostrados acima é possível inferir que os testes de aceitação executados pelos usuários possuem uma eficiência muito maior na qualidade do produto do que os teste automatizados, tendo em vista que, os testes criados pelos desenvolvedores não levam em consideração fatores como, qualidade de interação e design da interface, fatores que se mostraram de muita importância na execução das atividades. </p>
+
+
 # 5. Referências Bibliográficas
 
 * <p align = "justify"> BERNARDO, P. C., KON, F. A importância dos Testes Automatizados. 2008. Engenharia de Software Magazine.
